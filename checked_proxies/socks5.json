@@ -1,2300 +1,1982 @@
 [
   {
-    "address": "43.163.112.81:1080",
+    "address": "138.199.25.13:3908",
     "proxy_type": "socks5",
-    "latency_ms": 108.723063,
-    "checked_at": "2026-12-27T04:07:25.111721115Z"
+    "latency_ms": 172.562471,
+    "checked_at": "2026-12-27T10:07:03.719899126Z"
   },
   {
-    "address": "103.155.196.83:34567",
+    "address": "103.180.123.111:1080",
     "proxy_type": "socks5",
-    "latency_ms": 200.902836,
-    "checked_at": "2026-12-27T01:51:11.932227834Z"
+    "latency_ms": 251.77358,
+    "checked_at": "2026-12-27T09:36:21.78279221Z"
+  },
+  {
+    "address": "138.199.25.13:3906",
+    "proxy_type": "socks5",
+    "latency_ms": 264.439767,
+    "checked_at": "2026-12-27T10:07:03.785115409Z"
   },
   {
     "address": "43.198.26.236:1080",
     "proxy_type": "socks5",
-    "latency_ms": 238.99873799999997,
-    "checked_at": "2026-12-27T04:07:24.792338449Z"
-  },
-  {
-    "address": "45.198.11.115:1082",
-    "proxy_type": "socks5",
-    "latency_ms": 272.558181,
-    "checked_at": "2026-12-27T04:18:02.601834856Z"
-  },
-  {
-    "address": "110.235.240.223:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 313.181095,
-    "checked_at": "2026-12-27T02:09:39.189265268Z"
-  },
-  {
-    "address": "119.46.180.250:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 336.99102800000003,
-    "checked_at": "2026-12-27T02:16:51.786401175Z"
+    "latency_ms": 316.733834,
+    "checked_at": "2026-12-27T11:50:04.658611062Z"
   },
   {
     "address": "123.58.219.171:10808",
     "proxy_type": "socks5",
-    "latency_ms": 395.298983,
-    "checked_at": "2026-12-27T02:20:22.157873956Z"
-  },
-  {
-    "address": "9.154.253.201:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 412.03185599999995,
-    "checked_at": "2026-12-27T05:26:42.234745675Z"
-  },
-  {
-    "address": "118.174.196.205:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 423.18472099999997,
-    "checked_at": "2026-12-27T02:16:08.965445308Z"
-  },
-  {
-    "address": "103.125.148.219:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 558.933221,
-    "checked_at": "2026-12-27T01:49:04.639418411Z"
-  },
-  {
-    "address": "49.150.29.227:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 573.672882,
-    "checked_at": "2026-12-27T04:40:36.25030091Z"
-  },
-  {
-    "address": "103.138.145.102:1999",
-    "proxy_type": "socks5",
-    "latency_ms": 581.6055369999999,
-    "checked_at": "2026-12-27T01:49:42.663193197Z"
-  },
-  {
-    "address": "116.50.209.234:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 583.939675,
-    "checked_at": "2026-12-27T02:14:33.087580003Z"
-  },
-  {
-    "address": "121.241.64.115:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 591.764958,
-    "checked_at": "2026-12-27T02:18:59.112858155Z"
-  },
-  {
-    "address": "172.105.192.212:9080",
-    "proxy_type": "socks5",
-    "latency_ms": 607.470088,
-    "checked_at": "2026-12-27T03:01:03.503751187Z"
-  },
-  {
-    "address": "192.232.48.24:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 614.325898,
-    "checked_at": "2026-12-27T03:29:59.863318435Z"
-  },
-  {
-    "address": "183.106.215.208:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 624.74162,
-    "checked_at": "2026-12-27T03:13:57.498205579Z"
-  },
-  {
-    "address": "103.189.63.149:53053",
-    "proxy_type": "socks5",
-    "latency_ms": 650.200955,
-    "checked_at": "2026-12-27T01:55:02.472179836Z"
-  },
-  {
-    "address": "171.253.94.71:1081",
-    "proxy_type": "socks5",
-    "latency_ms": 666.796544,
-    "checked_at": "2026-12-27T03:00:43.606431166Z"
-  },
-  {
-    "address": "70.39.200.115:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 713.437129,
-    "checked_at": "2026-12-27T05:07:04.802686928Z"
-  },
-  {
-    "address": "124.41.204.50:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 740.405617,
-    "checked_at": "2026-12-27T02:20:44.907973673Z"
-  },
-  {
-    "address": "101.36.104.239:10808",
-    "proxy_type": "socks5",
-    "latency_ms": 741.5376200000001,
-    "checked_at": "2026-12-27T01:45:59.027130486Z"
-  },
-  {
-    "address": "115.79.230.97:5001",
-    "proxy_type": "socks5",
-    "latency_ms": 768.679156,
-    "checked_at": "2026-12-27T02:13:12.801804764Z"
-  },
-  {
-    "address": "101.36.104.46:10808",
-    "proxy_type": "socks5",
-    "latency_ms": 770.275863,
-    "checked_at": "2026-12-27T01:45:59.428277162Z"
-  },
-  {
-    "address": "36.255.227.196:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 774.930332,
-    "checked_at": "2026-12-27T03:57:49.539925055Z"
-  },
-  {
-    "address": "47.247.129.218:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 787.934374,
-    "checked_at": "2026-12-27T04:37:20.022770502Z"
-  },
-  {
-    "address": "121.169.46.116:1090",
-    "proxy_type": "socks5",
-    "latency_ms": 804.567249,
-    "checked_at": "2026-12-27T02:18:45.909997909Z"
-  },
-  {
-    "address": "27.110.158.162:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 886.2059519999999,
-    "checked_at": "2026-12-27T03:52:48.875389981Z"
-  },
-  {
-    "address": "124.41.252.82:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 934.514761,
-    "checked_at": "2026-12-27T02:20:47.090675556Z"
-  },
-  {
-    "address": "107.189.11.28:8443",
-    "proxy_type": "socks5",
-    "latency_ms": 1009.412989,
-    "checked_at": "2026-12-27T02:06:11.224196468Z"
-  },
-  {
-    "address": "47.247.131.102:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1027.380484,
-    "checked_at": "2026-12-27T04:37:16.565481291Z"
-  },
-  {
-    "address": "47.247.130.50:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1061.801199,
-    "checked_at": "2026-12-27T04:37:16.327041011Z"
-  },
-  {
-    "address": "202.69.63.102:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1065.682872,
-    "checked_at": "2026-12-27T03:42:38.360704869Z"
-  },
-  {
-    "address": "43.131.25.228:9000",
-    "proxy_type": "socks5",
-    "latency_ms": 1083.933091,
-    "checked_at": "2026-12-27T04:06:47.105315786Z"
-  },
-  {
-    "address": "47.247.131.166:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1089.289924,
-    "checked_at": "2026-12-27T04:37:17.115894806Z"
-  },
-  {
-    "address": "213.165.40.7:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1141.384832,
-    "checked_at": "2026-12-27T03:48:08.300746133Z"
-  },
-  {
-    "address": "154.208.58.97:1081",
-    "proxy_type": "socks5",
-    "latency_ms": 1159.865986,
-    "checked_at": "2026-12-27T02:34:49.481595287Z"
-  },
-  {
-    "address": "88.218.76.36:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1164.2881750000001,
-    "checked_at": "2026-12-27T05:24:57.393630285Z"
-  },
-  {
-    "address": "46.19.105.157:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1200.0155590000002,
-    "checked_at": "2026-12-27T04:33:32.791257058Z"
-  },
-  {
-    "address": "171.253.94.71:1090",
-    "proxy_type": "socks5",
-    "latency_ms": 1203.0113170000002,
-    "checked_at": "2026-12-27T03:00:44.231622722Z"
-  },
-  {
-    "address": "110.34.2.40:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1213.4978469999999,
-    "checked_at": "2026-12-27T02:09:38.253009711Z"
-  },
-  {
-    "address": "80.68.183.166:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1269.7544970000001,
-    "checked_at": "2026-12-27T05:20:09.901798039Z"
-  },
-  {
-    "address": "203.189.155.68:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1301.7116099999998,
-    "checked_at": "2026-12-27T03:43:10.009602192Z"
-  },
-  {
-    "address": "37.49.224.243:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1303.056653,
-    "checked_at": "2026-12-27T03:59:44.739617332Z"
-  },
-  {
-    "address": "194.44.116.121:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1368.281842,
-    "checked_at": "2026-12-27T03:35:16.338100898Z"
-  },
-  {
-    "address": "46.99.132.148:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1371.765611,
-    "checked_at": "2026-12-27T04:34:50.736950586Z"
-  },
-  {
-    "address": "176.102.192.211:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1372.604126,
-    "checked_at": "2026-12-27T03:05:54.006738183Z"
-  },
-  {
-    "address": "1.10.186.131:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1391.0473180000001,
-    "checked_at": "2026-12-27T01:44:54.972791234Z"
-  },
-  {
-    "address": "124.120.108.240:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1391.942798,
-    "checked_at": "2026-12-27T02:20:39.063087757Z"
-  },
-  {
-    "address": "46.175.184.20:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1408.491784,
-    "checked_at": "2026-12-27T04:33:35.35756104Z"
-  },
-  {
-    "address": "45.61.188.134:44499",
-    "proxy_type": "socks5",
-    "latency_ms": 1422.138062,
-    "checked_at": "2026-12-27T04:20:25.216538007Z"
-  },
-  {
-    "address": "71.44.207.66:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1456.523168,
-    "checked_at": "2026-12-27T05:07:11.435553243Z"
-  },
-  {
-    "address": "111.118.152.207:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1458.546139,
-    "checked_at": "2026-12-27T02:10:12.128453312Z"
-  },
-  {
-    "address": "91.144.9.134:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1462.808649,
-    "checked_at": "2026-12-27T05:27:33.041648806Z"
-  },
-  {
-    "address": "89.148.196.156:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1466.344151,
-    "checked_at": "2026-12-27T05:25:23.532564553Z"
-  },
-  {
-    "address": "123.0.24.154:9090",
-    "proxy_type": "socks5",
-    "latency_ms": 1475.142766,
-    "checked_at": "2026-12-27T02:19:33.054581276Z"
-  },
-  {
-    "address": "103.206.68.241:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1487.257802,
-    "checked_at": "2026-12-27T01:55:44.975809056Z"
-  },
-  {
-    "address": "195.95.151.252:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1491.148506,
-    "checked_at": "2026-12-27T03:36:47.992473103Z"
-  },
-  {
-    "address": "36.37.224.122:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1499.890227,
-    "checked_at": "2026-12-27T03:57:59.033802027Z"
-  },
-  {
-    "address": "197.232.77.212:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1510.9620850000001,
-    "checked_at": "2026-12-27T03:37:18.974074125Z"
-  },
-  {
-    "address": "57.128.249.250:9052",
-    "proxy_type": "socks5",
-    "latency_ms": 1514.857992,
-    "checked_at": "2026-12-27T04:45:21.018164489Z"
-  },
-  {
-    "address": "89.121.205.186:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1527.5606430000003,
-    "checked_at": "2026-12-27T05:25:17.191086843Z"
-  },
-  {
-    "address": "103.9.185.33:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1548.053662,
-    "checked_at": "2026-12-27T01:59:48.480306081Z"
-  },
-  {
-    "address": "45.198.20.28:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1553.181014,
-    "checked_at": "2026-12-27T04:18:07.688869846Z"
-  },
-  {
-    "address": "91.144.9.131:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1555.5045830000001,
-    "checked_at": "2026-12-27T05:27:32.931401052Z"
-  },
-  {
-    "address": "84.253.122.42:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1561.515762,
-    "checked_at": "2026-12-27T05:22:29.458785801Z"
-  },
-  {
-    "address": "78.26.220.137:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1606.477538,
-    "checked_at": "2026-12-27T05:13:59.394636566Z"
-  },
-  {
-    "address": "213.231.47.254:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1614.152547,
-    "checked_at": "2026-12-27T03:48:21.819336356Z"
-  },
-  {
-    "address": "8.40.19.133:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1628.229636,
-    "checked_at": "2026-12-27T05:20:00.915222163Z"
-  },
-  {
-    "address": "148.230.146.98:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1669.299802,
-    "checked_at": "2026-12-27T02:31:57.412903034Z"
-  },
-  {
-    "address": "20.83.154.79:7070",
-    "proxy_type": "socks5",
-    "latency_ms": 1669.464936,
-    "checked_at": "2026-12-27T03:39:43.135162787Z"
-  },
-  {
-    "address": "192.210.197.131:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1672.532747,
-    "checked_at": "2026-12-27T03:29:55.013022426Z"
-  },
-  {
-    "address": "31.145.83.2:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1696.0811449999999,
-    "checked_at": "2026-12-27T03:55:27.046754601Z"
-  },
-  {
-    "address": "113.161.185.238:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1703.4759020000001,
-    "checked_at": "2026-12-27T02:11:00.877213821Z"
-  },
-  {
-    "address": "110.34.3.158:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1720.817083,
-    "checked_at": "2026-12-27T02:09:47.040473023Z"
-  },
-  {
-    "address": "82.116.60.184:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1746.7616540000001,
-    "checked_at": "2026-12-27T05:20:52.837983604Z"
-  },
-  {
-    "address": "14.195.126.126:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1750.502496,
-    "checked_at": "2026-12-27T02:25:49.460763624Z"
-  },
-  {
-    "address": "103.85.159.201:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1751.761141,
-    "checked_at": "2026-12-27T01:59:28.374500707Z"
-  },
-  {
-    "address": "148.230.249.114:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1752.0391630000001,
-    "checked_at": "2026-12-27T02:32:05.115160226Z"
-  },
-  {
-    "address": "91.107.179.68:10809",
-    "proxy_type": "socks5",
-    "latency_ms": 1755.893575,
-    "checked_at": "2026-12-27T05:26:58.120496591Z"
-  },
-  {
-    "address": "47.103.30.64:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1764.639624,
-    "checked_at": "2026-12-27T04:34:55.201090752Z"
-  },
-  {
-    "address": "82.160.138.39:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1784.070039,
-    "checked_at": "2026-12-27T05:21:01.942487567Z"
-  },
-  {
-    "address": "178.253.99.88:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1784.9941019999999,
-    "checked_at": "2026-12-27T03:08:53.555608528Z"
-  },
-  {
-    "address": "115.127.69.169:12332",
-    "proxy_type": "socks5",
-    "latency_ms": 1812.4119429999998,
-    "checked_at": "2026-12-27T02:12:11.031895413Z"
-  },
-  {
-    "address": "78.187.157.235:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1851.576697,
-    "checked_at": "2026-12-27T05:13:56.504332143Z"
-  },
-  {
-    "address": "81.23.182.162:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1857.4638430000002,
-    "checked_at": "2026-12-27T05:20:41.675688665Z"
-  },
-  {
-    "address": "178.160.199.30:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1858.518277,
-    "checked_at": "2026-12-27T03:08:15.127079743Z"
-  },
-  {
-    "address": "118.113.245.106:8989",
-    "proxy_type": "socks5",
-    "latency_ms": 1868.063989,
-    "checked_at": "2026-12-27T02:15:58.940522664Z"
-  },
-  {
-    "address": "31.44.5.192:1081",
-    "proxy_type": "socks5",
-    "latency_ms": 1871.190045,
-    "checked_at": "2026-12-27T03:55:57.933076025Z"
-  },
-  {
-    "address": "167.99.3.26:5822",
-    "proxy_type": "socks5",
-    "latency_ms": 1882.6115570000002,
-    "checked_at": "2026-12-27T02:44:58.173596211Z"
-  },
-  {
-    "address": "91.139.81.211:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1884.199047,
-    "checked_at": "2026-12-27T05:27:37.68938308Z"
-  },
-  {
-    "address": "78.156.229.34:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1892.0369799999999,
-    "checked_at": "2026-12-27T05:13:57.441627317Z"
-  },
-  {
-    "address": "93.118.165.134:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1913.1469869999999,
-    "checked_at": "2026-12-27T05:29:32.653906662Z"
-  },
-  {
-    "address": "148.230.249.245:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1955.380417,
-    "checked_at": "2026-12-27T02:31:59.904235564Z"
-  },
-  {
-    "address": "111.119.162.248:10943",
-    "proxy_type": "socks5",
-    "latency_ms": 1959.686972,
-    "checked_at": "2026-12-27T02:10:09.626522162Z"
-  },
-  {
-    "address": "142.190.95.154:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1969.6416239999999,
-    "checked_at": "2026-12-27T02:28:18.945784298Z"
-  },
-  {
-    "address": "90.150.21.88:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 1996.0716419999999,
-    "checked_at": "2026-12-27T05:26:44.776691079Z"
-  },
-  {
-    "address": "46.232.249.209:40001",
-    "proxy_type": "socks5",
-    "latency_ms": 1997.77691,
-    "checked_at": "2026-12-27T04:33:56.614883149Z"
-  },
-  {
-    "address": "81.23.187.118:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2028.286224,
-    "checked_at": "2026-12-27T05:20:36.910806557Z"
-  },
-  {
-    "address": "160.22.197.46:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2034.860832,
-    "checked_at": "2026-12-27T02:40:40.736297645Z"
-  },
-  {
-    "address": "94.141.178.82:1088",
-    "proxy_type": "socks5",
-    "latency_ms": 2037.8591350000002,
-    "checked_at": "2026-12-27T05:30:30.622708048Z"
-  },
-  {
-    "address": "154.57.220.106:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2045.6095200000002,
-    "checked_at": "2026-12-27T02:35:36.960939688Z"
-  },
-  {
-    "address": "89.175.193.86:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2083.114506,
-    "checked_at": "2026-12-27T05:25:28.921923135Z"
-  },
-  {
-    "address": "103.193.255.99:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2104.8212949999997,
-    "checked_at": "2026-12-27T01:55:29.126590312Z"
-  },
-  {
-    "address": "103.176.187.228:9090",
-    "proxy_type": "socks5",
-    "latency_ms": 2111.446362,
-    "checked_at": "2026-12-27T01:54:00.600221993Z"
-  },
-  {
-    "address": "192.254.65.12:10808",
-    "proxy_type": "socks5",
-    "latency_ms": 2126.5795879999996,
-    "checked_at": "2026-12-27T03:30:09.938789383Z"
-  },
-  {
-    "address": "129.222.104.24:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2127.742504,
-    "checked_at": "2026-12-27T02:22:07.102958515Z"
-  },
-  {
-    "address": "181.78.74.210:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2132.9971,
-    "checked_at": "2026-12-27T03:12:59.23584294Z"
-  },
-  {
-    "address": "91.126.220.227:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2134.510717,
-    "checked_at": "2026-12-27T05:27:07.379126919Z"
-  },
-  {
-    "address": "129.222.104.137:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2144.387912,
-    "checked_at": "2026-12-27T02:22:00.620179475Z"
-  },
-  {
-    "address": "148.230.167.203:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2149.238145,
-    "checked_at": "2026-12-27T02:32:03.493462088Z"
-  },
-  {
-    "address": "78.110.158.176:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2161.668767,
-    "checked_at": "2026-12-27T05:13:25.001463419Z"
-  },
-  {
-    "address": "84.254.198.175:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2169.927463,
-    "checked_at": "2026-12-27T05:22:30.981758562Z"
-  },
-  {
-    "address": "129.222.104.28:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2172.073168,
-    "checked_at": "2026-12-27T02:22:01.92892431Z"
-  },
-  {
-    "address": "46.172.125.101:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2220.399241,
-    "checked_at": "2026-12-27T04:31:58.188181472Z"
-  },
-  {
-    "address": "177.253.115.250:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2221.958215,
-    "checked_at": "2026-12-27T03:07:17.32791337Z"
-  },
-  {
-    "address": "139.59.154.236:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2242.9468159999997,
-    "checked_at": "2026-12-27T02:25:28.764494587Z"
-  },
-  {
-    "address": "43.156.118.60:9050",
-    "proxy_type": "socks5",
-    "latency_ms": 2245.450913,
-    "checked_at": "2026-12-27T04:07:10.53470008Z"
-  },
-  {
-    "address": "160.119.151.50:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2250.918843,
-    "checked_at": "2026-12-27T02:40:15.944313783Z"
-  },
-  {
-    "address": "167.99.3.26:5078",
-    "proxy_type": "socks5",
-    "latency_ms": 2255.080697,
-    "checked_at": "2026-12-27T02:44:55.137518855Z"
-  },
-  {
-    "address": "176.241.182.72:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2283.492784,
-    "checked_at": "2026-12-27T03:06:32.378057759Z"
-  },
-  {
-    "address": "177.253.144.138:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2299.4122319999997,
-    "checked_at": "2026-12-27T03:07:23.142157515Z"
-  },
-  {
-    "address": "167.99.3.26:5093",
-    "proxy_type": "socks5",
-    "latency_ms": 2301.558031,
-    "checked_at": "2026-12-27T02:44:54.169560493Z"
-  },
-  {
-    "address": "167.99.3.26:6060",
-    "proxy_type": "socks5",
-    "latency_ms": 2306.832946,
-    "checked_at": "2026-12-27T02:44:59.086125571Z"
-  },
-  {
-    "address": "212.111.195.115:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2341.151547,
-    "checked_at": "2026-12-27T03:46:48.766694815Z"
-  },
-  {
-    "address": "85.143.71.188:10808",
-    "proxy_type": "socks5",
-    "latency_ms": 2351.136219,
-    "checked_at": "2026-12-27T05:22:50.229575815Z"
-  },
-  {
-    "address": "80.72.176.101:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2353.312606,
-    "checked_at": "2026-12-27T05:20:16.356272877Z"
-  },
-  {
-    "address": "118.179.155.202:9090",
-    "proxy_type": "socks5",
-    "latency_ms": 2358.852561,
-    "checked_at": "2026-12-27T02:16:19.767730227Z"
-  },
-  {
-    "address": "91.237.241.106:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2379.0615860000003,
-    "checked_at": "2026-12-27T05:28:46.826450814Z"
-  },
-  {
-    "address": "91.237.241.85:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2390.320781,
-    "checked_at": "2026-12-27T05:28:47.161261338Z"
-  },
-  {
-    "address": "113.161.248.167:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2391.343129,
-    "checked_at": "2026-12-27T02:11:03.215450624Z"
+    "latency_ms": 331.835204,
+    "checked_at": "2026-12-27T10:02:21.063844006Z"
   },
   {
     "address": "203.189.151.98:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2395.13269,
-    "checked_at": "2026-12-27T03:43:05.277380817Z"
+    "latency_ms": 390.36504,
+    "checked_at": "2026-12-27T11:25:46.519130974Z"
   },
   {
-    "address": "171.253.94.71:1093",
+    "address": "113.160.188.21:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2416.003082,
-    "checked_at": "2026-12-27T03:00:45.50282552Z"
+    "latency_ms": 415.59436999999997,
+    "checked_at": "2026-12-27T09:52:57.135738688Z"
   },
   {
-    "address": "194.44.130.218:1080",
+    "address": "103.86.187.126:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2431.6140600000003,
-    "checked_at": "2026-12-27T03:35:22.934893598Z"
+    "latency_ms": 421.909484,
+    "checked_at": "2026-12-27T09:41:29.582762116Z"
   },
   {
-    "address": "61.7.143.134:1080",
+    "address": "9.154.253.201:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2466.2089069999997,
-    "checked_at": "2026-12-27T04:46:08.810632074Z"
+    "latency_ms": 427.645936,
+    "checked_at": "2026-12-27T13:08:28.717094344Z"
   },
   {
-    "address": "103.174.122.197:8199",
+    "address": "118.71.172.208:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2470.440306,
-    "checked_at": "2026-12-27T01:53:45.10252792Z"
+    "latency_ms": 444.24917200000004,
+    "checked_at": "2026-12-27T09:58:28.404666593Z"
   },
   {
-    "address": "93.184.8.22:1080",
+    "address": "183.106.215.208:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2475.2342179999996,
-    "checked_at": "2026-12-27T05:29:56.763634242Z"
+    "latency_ms": 484.83928799999995,
+    "checked_at": "2026-12-27T10:56:31.591902447Z"
   },
   {
-    "address": "94.244.45.61:1080",
+    "address": "103.82.23.118:6182",
     "proxy_type": "socks5",
-    "latency_ms": 2475.943167,
-    "checked_at": "2026-12-27T05:31:01.3383281Z"
+    "latency_ms": 503.95473599999997,
+    "checked_at": "2026-12-27T09:41:13.910016059Z"
   },
   {
-    "address": "82.196.69.34:1080",
+    "address": "115.147.186.198:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2496.844871,
-    "checked_at": "2026-12-27T05:21:00.897685474Z"
+    "latency_ms": 531.569787,
+    "checked_at": "2026-12-27T09:54:11.083097294Z"
   },
   {
-    "address": "61.142.113.42:6666",
+    "address": "111.92.189.158:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2504.9113350000002,
-    "checked_at": "2026-12-27T04:46:03.545834532Z"
+    "latency_ms": 625.775801,
+    "checked_at": "2026-12-27T09:52:25.744295573Z"
   },
   {
-    "address": "178.158.197.164:1080",
+    "address": "101.36.104.239:10808",
     "proxy_type": "socks5",
-    "latency_ms": 2512.954277,
-    "checked_at": "2026-12-27T03:08:19.071984428Z"
+    "latency_ms": 769.4820249999999,
+    "checked_at": "2026-12-27T09:27:50.169411996Z"
   },
   {
-    "address": "139.100.18.39:1080",
+    "address": "202.166.205.232:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2514.737132,
-    "checked_at": "2026-12-27T02:25:08.10147079Z"
+    "latency_ms": 769.8915629999999,
+    "checked_at": "2026-12-27T11:24:32.899291819Z"
   },
   {
-    "address": "103.239.201.50:58765",
+    "address": "202.40.190.74:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2515.5349180000003,
-    "checked_at": "2026-12-27T01:56:35.696028451Z"
+    "latency_ms": 770.37877,
+    "checked_at": "2026-12-27T11:24:48.343145939Z"
   },
   {
-    "address": "177.20.176.77:1080",
+    "address": "107.189.11.28:8443",
     "proxy_type": "socks5",
-    "latency_ms": 2515.898569,
-    "checked_at": "2026-12-27T03:07:04.149981647Z"
+    "latency_ms": 823.519542,
+    "checked_at": "2026-12-27T09:48:10.931969466Z"
   },
   {
-    "address": "138.252.253.3:1080",
+    "address": "202.91.41.102:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2517.348916,
-    "checked_at": "2026-12-27T02:24:55.386266122Z"
+    "latency_ms": 829.481892,
+    "checked_at": "2026-12-27T11:25:15.67552232Z"
   },
   {
-    "address": "39.106.170.168:1080",
+    "address": "121.169.46.116:1090",
     "proxy_type": "socks5",
-    "latency_ms": 2571.2937930000003,
-    "checked_at": "2026-12-27T04:05:01.312081848Z"
+    "latency_ms": 830.527717,
+    "checked_at": "2026-12-27T10:00:46.476872182Z"
   },
   {
-    "address": "119.63.130.153:1080",
+    "address": "70.39.200.115:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2581.5572150000003,
-    "checked_at": "2026-12-27T02:17:00.505986066Z"
+    "latency_ms": 838.887787,
+    "checked_at": "2026-12-27T12:49:04.931921439Z"
   },
   {
-    "address": "176.122.117.59:1080",
+    "address": "123.25.5.102:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2643.9136009999997,
-    "checked_at": "2026-12-27T03:06:08.530249694Z"
+    "latency_ms": 1039.14838,
+    "checked_at": "2026-12-27T10:02:12.382215864Z"
   },
   {
-    "address": "103.138.145.150:1999",
+    "address": "103.180.255.130:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2647.444014,
-    "checked_at": "2026-12-27T01:49:50.603198145Z"
+    "latency_ms": 1069.222422,
+    "checked_at": "2026-12-27T09:36:33.237394036Z"
   },
   {
-    "address": "202.178.116.246:1080",
+    "address": "128.199.37.92:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2668.415805,
-    "checked_at": "2026-12-27T03:42:00.59860728Z"
+    "latency_ms": 1130.82312,
+    "checked_at": "2026-12-27T10:03:37.871034425Z"
   },
   {
-    "address": "167.99.3.26:6059",
+    "address": "166.0.150.13:1080",
     "proxy_type": "socks5",
-    "latency_ms": 2671.867147,
-    "checked_at": "2026-12-27T02:45:00.248658642Z"
-  },
-  {
-    "address": "213.231.48.159:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2696.659974,
-    "checked_at": "2026-12-27T03:48:23.023555969Z"
-  },
-  {
-    "address": "49.150.20.54:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2713.53372,
-    "checked_at": "2026-12-27T04:40:38.155666885Z"
-  },
-  {
-    "address": "83.237.11.138:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2717.354284,
-    "checked_at": "2026-12-27T05:21:49.115660527Z"
-  },
-  {
-    "address": "85.86.236.141:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2718.8457289999997,
-    "checked_at": "2026-12-27T05:23:40.473455124Z"
-  },
-  {
-    "address": "187.251.238.198:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2730.843862,
-    "checked_at": "2026-12-27T03:23:44.520387602Z"
-  },
-  {
-    "address": "67.204.153.223:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2763.4051619999996,
-    "checked_at": "2026-12-27T05:01:02.753265427Z"
-  },
-  {
-    "address": "193.106.61.86:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2767.221706,
-    "checked_at": "2026-12-27T03:30:24.401983411Z"
-  },
-  {
-    "address": "39.106.165.196:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2787.897562,
-    "checked_at": "2026-12-27T04:05:01.520034567Z"
-  },
-  {
-    "address": "103.9.185.109:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2802.481797,
-    "checked_at": "2026-12-27T01:59:44.002844246Z"
-  },
-  {
-    "address": "124.41.225.6:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2844.0724619999996,
-    "checked_at": "2026-12-27T02:20:47.639674188Z"
-  },
-  {
-    "address": "103.124.174.101:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2868.686772,
-    "checked_at": "2026-12-27T01:49:04.397810314Z"
-  },
-  {
-    "address": "47.247.130.174:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 2890.928296,
-    "checked_at": "2026-12-27T04:37:22.877438532Z"
-  },
-  {
-    "address": "57.128.231.218:1009",
-    "proxy_type": "socks5",
-    "latency_ms": 2922.867788,
-    "checked_at": "2026-12-27T04:45:21.992731071Z"
-  },
-  {
-    "address": "43.135.145.201:10808",
-    "proxy_type": "socks5",
-    "latency_ms": 2982.479193,
-    "checked_at": "2026-12-27T04:06:56.854667658Z"
-  },
-  {
-    "address": "24.233.0.231:6001",
-    "proxy_type": "socks5",
-    "latency_ms": 3025.392564,
-    "checked_at": "2026-12-27T03:52:41.235338866Z"
-  },
-  {
-    "address": "115.186.150.118:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3036.771608,
-    "checked_at": "2026-12-27T02:12:25.05095176Z"
-  },
-  {
-    "address": "176.62.229.17:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3037.6670520000002,
-    "checked_at": "2026-12-27T03:06:29.815574475Z"
-  },
-  {
-    "address": "200.125.44.242:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3053.407186,
-    "checked_at": "2026-12-27T03:40:06.107653766Z"
-  },
-  {
-    "address": "103.248.47.230:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3079.664405,
-    "checked_at": "2026-12-27T01:57:03.762290731Z"
-  },
-  {
-    "address": "102.0.13.194:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3080.5160300000002,
-    "checked_at": "2026-12-27T01:46:26.078124777Z"
-  },
-  {
-    "address": "92.62.73.8:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3099.8645659999997,
-    "checked_at": "2026-12-27T05:29:29.34474545Z"
-  },
-  {
-    "address": "217.113.119.222:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3119.948175,
-    "checked_at": "2026-12-27T03:49:42.270265925Z"
-  },
-  {
-    "address": "167.99.3.26:5490",
-    "proxy_type": "socks5",
-    "latency_ms": 3120.629047,
-    "checked_at": "2026-12-27T02:44:56.396987924Z"
-  },
-  {
-    "address": "188.232.115.151:8083",
-    "proxy_type": "socks5",
-    "latency_ms": 3137.894426,
-    "checked_at": "2026-12-27T03:24:43.406532248Z"
-  },
-  {
-    "address": "47.247.130.34:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3138.5995040000003,
-    "checked_at": "2026-12-27T04:37:23.887197394Z"
-  },
-  {
-    "address": "102.211.145.29:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3142.033209,
-    "checked_at": "2026-12-27T01:47:24.309529859Z"
-  },
-  {
-    "address": "119.148.7.10:22122",
-    "proxy_type": "socks5",
-    "latency_ms": 3187.719512,
-    "checked_at": "2026-12-27T02:16:44.902030847Z"
-  },
-  {
-    "address": "47.247.130.26:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3255.727589,
-    "checked_at": "2026-12-27T04:37:23.807583959Z"
-  },
-  {
-    "address": "167.99.3.26:5459",
-    "proxy_type": "socks5",
-    "latency_ms": 3262.1835539999997,
-    "checked_at": "2026-12-27T02:44:56.51253324Z"
-  },
-  {
-    "address": "43.231.114.52:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3267.554965,
-    "checked_at": "2026-12-27T04:07:50.593759309Z"
-  },
-  {
-    "address": "103.18.78.156:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3335.60759,
-    "checked_at": "2026-12-27T01:54:25.363481103Z"
-  },
-  {
-    "address": "148.230.175.77:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3338.649164,
-    "checked_at": "2026-12-27T02:31:59.510790678Z"
-  },
-  {
-    "address": "89.188.124.8:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3340.672544,
-    "checked_at": "2026-12-27T05:25:30.666840589Z"
-  },
-  {
-    "address": "103.236.190.197:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3381.453198,
-    "checked_at": "2026-12-27T01:56:38.269841586Z"
-  },
-  {
-    "address": "62.162.237.162:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3385.380085,
-    "checked_at": "2026-12-27T04:46:50.631498579Z"
-  },
-  {
-    "address": "91.225.170.25:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3389.776131,
-    "checked_at": "2026-12-27T05:28:30.889616589Z"
-  },
-  {
-    "address": "89.230.243.11:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3400.537341,
-    "checked_at": "2026-12-27T05:25:51.791401966Z"
-  },
-  {
-    "address": "47.247.130.62:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3403.481449,
-    "checked_at": "2026-12-27T04:37:24.266397427Z"
-  },
-  {
-    "address": "178.210.132.251:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3433.083001,
-    "checked_at": "2026-12-27T03:08:44.397294223Z"
-  },
-  {
-    "address": "210.77.27.162:7890",
-    "proxy_type": "socks5",
-    "latency_ms": 3466.372222,
-    "checked_at": "2026-12-27T03:46:33.745658258Z"
-  },
-  {
-    "address": "37.53.90.82:12542",
-    "proxy_type": "socks5",
-    "latency_ms": 3468.191268,
-    "checked_at": "2026-12-27T03:59:42.002899431Z"
-  },
-  {
-    "address": "192.109.217.149:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3482.3366770000002,
-    "checked_at": "2026-12-27T03:29:31.906305439Z"
-  },
-  {
-    "address": "47.247.130.10:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3486.140298,
-    "checked_at": "2026-12-27T04:37:17.457744355Z"
-  },
-  {
-    "address": "118.68.3.58:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3500.767101,
-    "checked_at": "2026-12-27T02:16:23.948527237Z"
-  },
-  {
-    "address": "163.53.204.178:9813",
-    "proxy_type": "socks5",
-    "latency_ms": 3505.5443,
-    "checked_at": "2026-12-27T02:42:24.394953136Z"
-  },
-  {
-    "address": "123.253.0.66:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3542.070799,
-    "checked_at": "2026-12-27T02:20:16.957234622Z"
-  },
-  {
-    "address": "1.1.176.87:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3573.910353,
-    "checked_at": "2026-12-27T01:44:57.197300619Z"
-  },
-  {
-    "address": "92.43.166.54:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3574.753875,
-    "checked_at": "2026-12-27T05:29:33.999228905Z"
-  },
-  {
-    "address": "94.19.13.170:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3586.461834,
-    "checked_at": "2026-12-27T05:30:46.881441984Z"
-  },
-  {
-    "address": "79.98.34.73:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3587.733691,
-    "checked_at": "2026-12-27T05:14:38.258069516Z"
-  },
-  {
-    "address": "200.170.200.106:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3595.6469549999997,
-    "checked_at": "2026-12-27T03:40:08.273386106Z"
-  },
-  {
-    "address": "92.5.160.32:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3602.106191,
-    "checked_at": "2026-12-27T05:29:28.675135694Z"
-  },
-  {
-    "address": "178.176.118.74:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3603.4020299999997,
-    "checked_at": "2026-12-27T03:08:25.100300382Z"
-  },
-  {
-    "address": "95.64.176.90:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3634.132321,
-    "checked_at": "2026-12-27T05:31:46.17731277Z"
-  },
-  {
-    "address": "46.33.34.225:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3646.762921,
-    "checked_at": "2026-12-27T04:34:46.166738871Z"
-  },
-  {
-    "address": "185.143.176.162:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3653.007379,
-    "checked_at": "2026-12-27T03:15:03.646864351Z"
-  },
-  {
-    "address": "78.131.12.138:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3667.040089,
-    "checked_at": "2026-12-27T05:13:41.880360784Z"
-  },
-  {
-    "address": "14.195.147.225:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3677.369369,
-    "checked_at": "2026-12-27T02:25:51.517496878Z"
-  },
-  {
-    "address": "47.247.129.254:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3679.995719,
-    "checked_at": "2026-12-27T04:37:23.109441549Z"
-  },
-  {
-    "address": "176.39.25.78:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3683.8555939999997,
-    "checked_at": "2026-12-27T03:06:34.887372151Z"
-  },
-  {
-    "address": "47.247.130.90:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3694.215264,
-    "checked_at": "2026-12-27T04:37:24.696369226Z"
-  },
-  {
-    "address": "103.138.145.204:1999",
-    "proxy_type": "socks5",
-    "latency_ms": 3703.3388299999997,
-    "checked_at": "2026-12-27T01:49:46.398157278Z"
-  },
-  {
-    "address": "103.138.145.202:1999",
-    "proxy_type": "socks5",
-    "latency_ms": 3722.071654,
-    "checked_at": "2026-12-27T01:49:46.38558136Z"
-  },
-  {
-    "address": "57.128.231.218:1006",
-    "proxy_type": "socks5",
-    "latency_ms": 3731.9408750000002,
-    "checked_at": "2026-12-27T04:45:28.219003646Z"
-  },
-  {
-    "address": "45.71.15.149:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3746.175259,
-    "checked_at": "2026-12-27T04:21:05.177770218Z"
-  },
-  {
-    "address": "154.94.235.84:1081",
-    "proxy_type": "socks5",
-    "latency_ms": 3749.867064,
-    "checked_at": "2026-12-27T02:36:01.777791351Z"
-  },
-  {
-    "address": "118.179.93.24:9090",
-    "proxy_type": "socks5",
-    "latency_ms": 3751.414069,
-    "checked_at": "2026-12-27T02:16:22.461332843Z"
-  },
-  {
-    "address": "91.106.247.198:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3754.4528330000003,
-    "checked_at": "2026-12-27T05:27:00.224505601Z"
-  },
-  {
-    "address": "200.4.107.137:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3763.352345,
-    "checked_at": "2026-12-27T03:40:24.053627066Z"
-  },
-  {
-    "address": "108.208.233.227:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3766.236198,
-    "checked_at": "2026-12-27T02:06:30.795674301Z"
-  },
-  {
-    "address": "89.33.93.134:30000",
-    "proxy_type": "socks5",
-    "latency_ms": 3776.560551,
-    "checked_at": "2026-12-27T05:26:08.092582487Z"
-  },
-  {
-    "address": "110.76.144.112:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3780.6418710000003,
-    "checked_at": "2026-12-27T02:09:55.05846667Z"
-  },
-  {
-    "address": "202.142.167.194:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3780.811491,
-    "checked_at": "2026-12-27T03:41:40.722126732Z"
-  },
-  {
-    "address": "177.20.183.4:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3793.7586730000003,
-    "checked_at": "2026-12-27T03:07:00.442432737Z"
-  },
-  {
-    "address": "177.253.83.186:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3811.024993,
-    "checked_at": "2026-12-27T03:07:23.307192994Z"
-  },
-  {
-    "address": "102.177.115.206:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3844.33477,
-    "checked_at": "2026-12-27T01:46:55.335474093Z"
-  },
-  {
-    "address": "202.166.217.14:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3876.098303,
-    "checked_at": "2026-12-27T03:41:57.929760543Z"
-  },
-  {
-    "address": "110.34.1.148:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3896.533222,
-    "checked_at": "2026-12-27T02:09:38.484699154Z"
-  },
-  {
-    "address": "89.134.180.27:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3947.8623939999998,
-    "checked_at": "2026-12-27T05:25:20.114361332Z"
-  },
-  {
-    "address": "148.230.166.45:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3957.0907349999998,
-    "checked_at": "2026-12-27T02:31:59.714457198Z"
-  },
-  {
-    "address": "47.247.130.54:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 3964.825793,
-    "checked_at": "2026-12-27T04:37:24.75475986Z"
-  },
-  {
-    "address": "142.190.83.132:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4001.3816450000004,
-    "checked_at": "2026-12-27T02:28:15.467667727Z"
-  },
-  {
-    "address": "37.208.45.30:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4035.0699380000005,
-    "checked_at": "2026-12-27T03:59:09.203628897Z"
-  },
-  {
-    "address": "95.3.92.2:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4105.949500000001,
-    "checked_at": "2026-12-27T05:31:43.789552278Z"
-  },
-  {
-    "address": "149.88.72.174:5555",
-    "proxy_type": "socks5",
-    "latency_ms": 4162.431066,
-    "checked_at": "2026-12-27T02:33:06.623622996Z"
-  },
-  {
-    "address": "58.48.84.30:7302",
-    "proxy_type": "socks5",
-    "latency_ms": 4183.79969,
-    "checked_at": "2026-12-27T04:45:42.553720476Z"
-  },
-  {
-    "address": "117.201.242.124:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4214.732855,
-    "checked_at": "2026-12-27T02:15:32.63977198Z"
-  },
-  {
-    "address": "49.87.152.85:8989",
-    "proxy_type": "socks5",
-    "latency_ms": 4268.431646999999,
-    "checked_at": "2026-12-27T04:41:01.241218973Z"
-  },
-  {
-    "address": "103.18.78.157:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4280.808096999999,
-    "checked_at": "2026-12-27T01:54:31.898241599Z"
-  },
-  {
-    "address": "78.110.155.229:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4309.7269750000005,
-    "checked_at": "2026-12-27T05:13:32.396038307Z"
-  },
-  {
-    "address": "110.38.233.122:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4327.358373,
-    "checked_at": "2026-12-27T02:09:44.739164175Z"
-  },
-  {
-    "address": "132.145.50.180:80",
-    "proxy_type": "socks5",
-    "latency_ms": 4350.533227,
-    "checked_at": "2026-12-27T02:23:22.454982825Z"
-  },
-  {
-    "address": "103.115.20.99:8199",
-    "proxy_type": "socks5",
-    "latency_ms": 4364.940267999999,
-    "checked_at": "2026-12-27T01:48:33.954201066Z"
-  },
-  {
-    "address": "103.81.110.190:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4371.3398640000005,
-    "checked_at": "2026-12-27T01:59:12.46474193Z"
-  },
-  {
-    "address": "163.47.37.190:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4379.664671,
-    "checked_at": "2026-12-27T02:42:14.952803909Z"
-  },
-  {
-    "address": "102.207.176.52:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4382.611599999999,
-    "checked_at": "2026-12-27T01:47:26.478498844Z"
-  },
-  {
-    "address": "159.195.72.64:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4397.7579000000005,
-    "checked_at": "2026-12-27T02:39:37.21066869Z"
-  },
-  {
-    "address": "124.248.177.44:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4414.5110970000005,
-    "checked_at": "2026-12-27T02:20:47.955485994Z"
-  },
-  {
-    "address": "103.191.218.119:69",
-    "proxy_type": "socks5",
-    "latency_ms": 4415.291520000001,
-    "checked_at": "2026-12-27T01:55:32.607711662Z"
-  },
-  {
-    "address": "203.189.135.140:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4437.761944,
-    "checked_at": "2026-12-27T03:43:06.542286722Z"
-  },
-  {
-    "address": "94.244.56.102:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4444.694391,
-    "checked_at": "2026-12-27T05:30:58.038177395Z"
-  },
-  {
-    "address": "79.98.46.212:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4452.1651950000005,
-    "checked_at": "2026-12-27T05:14:33.480011246Z"
-  },
-  {
-    "address": "80.82.40.129:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4453.90452,
-    "checked_at": "2026-12-27T05:20:20.789615252Z"
-  },
-  {
-    "address": "176.241.182.64:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4486.2319800000005,
-    "checked_at": "2026-12-27T03:06:29.047163919Z"
-  },
-  {
-    "address": "113.22.221.35:20000",
-    "proxy_type": "socks5",
-    "latency_ms": 4490.534977,
-    "checked_at": "2026-12-27T02:11:23.524574023Z"
+    "latency_ms": 1173.485527,
+    "checked_at": "2026-12-27T10:25:44.388918828Z"
   },
   {
     "address": "94.244.53.149:1080",
     "proxy_type": "socks5",
-    "latency_ms": 4491.623078,
-    "checked_at": "2026-12-27T05:30:57.935465477Z"
+    "latency_ms": 1226.597252,
+    "checked_at": "2026-12-27T13:12:34.378543695Z"
   },
   {
-    "address": "176.32.1.8:1080",
+    "address": "43.247.36.82:1080",
     "proxy_type": "socks5",
-    "latency_ms": 4509.284797,
-    "checked_at": "2026-12-27T03:06:29.470496124Z"
+    "latency_ms": 1255.724233,
+    "checked_at": "2026-12-27T11:50:34.861579401Z"
+  },
+  {
+    "address": "103.81.110.190:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1327.864454,
+    "checked_at": "2026-12-27T09:41:00.927680369Z"
+  },
+  {
+    "address": "103.103.146.149:7080",
+    "proxy_type": "socks5",
+    "latency_ms": 1367.189492,
+    "checked_at": "2026-12-27T09:29:55.772372984Z"
+  },
+  {
+    "address": "5.58.178.99:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1371.868747,
+    "checked_at": "2026-12-27T12:24:57.691121357Z"
+  },
+  {
+    "address": "79.136.112.244:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1408.677741,
+    "checked_at": "2026-12-27T12:55:54.40432372Z"
+  },
+  {
+    "address": "118.71.186.166:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1413.872885,
+    "checked_at": "2026-12-27T09:58:31.577441995Z"
+  },
+  {
+    "address": "203.126.132.126:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1416.6088379999999,
+    "checked_at": "2026-12-27T11:25:27.813864057Z"
+  },
+  {
+    "address": "114.131.74.90:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1416.98786,
+    "checked_at": "2026-12-27T09:53:47.053038822Z"
+  },
+  {
+    "address": "118.70.151.55:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1464.801573,
+    "checked_at": "2026-12-27T09:58:31.181971031Z"
+  },
+  {
+    "address": "183.81.76.239:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1507.440897,
+    "checked_at": "2026-12-27T10:56:51.886513731Z"
+  },
+  {
+    "address": "178.253.99.15:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1514.830413,
+    "checked_at": "2026-12-27T10:51:15.302347373Z"
+  },
+  {
+    "address": "185.174.17.62:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1525.238778,
+    "checked_at": "2026-12-27T10:58:32.341746783Z"
   },
   {
     "address": "178.158.196.154:1080",
     "proxy_type": "socks5",
-    "latency_ms": 4514.6559990000005,
-    "checked_at": "2026-12-27T03:08:20.996279469Z"
+    "latency_ms": 1544.792532,
+    "checked_at": "2026-12-27T10:50:30.480952613Z"
   },
   {
-    "address": "129.222.104.91:1080",
+    "address": "77.76.158.243:1080",
     "proxy_type": "socks5",
-    "latency_ms": 4552.034041,
-    "checked_at": "2026-12-27T02:22:05.479108669Z"
+    "latency_ms": 1547.838212,
+    "checked_at": "2026-12-27T12:54:53.571634201Z"
   },
   {
-    "address": "184.183.151.89:1080",
+    "address": "103.178.121.234:1080",
     "proxy_type": "socks5",
-    "latency_ms": 4563.570463,
-    "checked_at": "2026-12-27T03:14:39.396924795Z"
+    "latency_ms": 1585.5716479999999,
+    "checked_at": "2026-12-27T09:36:05.629887741Z"
   },
   {
-    "address": "87.117.2.201:1080",
+    "address": "46.232.249.209:40001",
     "proxy_type": "socks5",
-    "latency_ms": 4576.615579,
-    "checked_at": "2026-12-27T05:24:22.910423492Z"
+    "latency_ms": 1622.779472,
+    "checked_at": "2026-12-27T12:16:23.696804074Z"
   },
   {
-    "address": "31.128.187.20:1080",
+    "address": "78.29.50.65:1080",
     "proxy_type": "socks5",
-    "latency_ms": 4586.719861,
-    "checked_at": "2026-12-27T03:55:27.600038887Z"
+    "latency_ms": 1655.804759,
+    "checked_at": "2026-12-27T12:55:40.47100402Z"
   },
   {
-    "address": "42.114.227.241:1080",
+    "address": "178.253.103.255:1080",
     "proxy_type": "socks5",
-    "latency_ms": 4592.97393,
-    "checked_at": "2026-12-27T04:06:24.283210414Z"
+    "latency_ms": 1683.412654,
+    "checked_at": "2026-12-27T10:51:08.488901414Z"
   },
   {
-    "address": "178.234.14.86:1080",
+    "address": "103.176.187.228:9090",
     "proxy_type": "socks5",
-    "latency_ms": 4625.381987,
-    "checked_at": "2026-12-27T03:08:46.492111421Z"
+    "latency_ms": 1731.811062,
+    "checked_at": "2026-12-27T09:36:02.466941495Z"
   },
   {
-    "address": "111.119.162.248:10986",
+    "address": "130.255.95.177:4080",
     "proxy_type": "socks5",
-    "latency_ms": 4644.66619,
-    "checked_at": "2026-12-27T02:10:28.717999305Z"
+    "latency_ms": 1741.901717,
+    "checked_at": "2026-12-27T10:05:02.058392859Z"
   },
   {
-    "address": "161.248.205.73:1080",
+    "address": "62.16.33.187:1080",
     "proxy_type": "socks5",
-    "latency_ms": 4647.79795,
-    "checked_at": "2026-12-27T02:41:11.350903103Z"
+    "latency_ms": 1781.338435,
+    "checked_at": "2026-12-27T12:29:16.159446503Z"
   },
   {
-    "address": "213.6.241.27:1080",
+    "address": "101.36.104.46:10808",
     "proxy_type": "socks5",
-    "latency_ms": 4668.919784,
-    "checked_at": "2026-12-27T03:48:38.902684822Z"
-  },
-  {
-    "address": "61.247.178.146:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4687.645809000001,
-    "checked_at": "2026-12-27T04:46:08.523248681Z"
-  },
-  {
-    "address": "103.62.95.44:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4701.719246,
-    "checked_at": "2026-12-27T01:58:25.162530399Z"
-  },
-  {
-    "address": "5.58.131.22:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4707.25078,
-    "checked_at": "2026-12-27T04:42:24.591768463Z"
-  },
-  {
-    "address": "223.25.109.74:8199",
-    "proxy_type": "socks5",
-    "latency_ms": 4780.268131,
-    "checked_at": "2026-12-27T03:51:38.906096541Z"
-  },
-  {
-    "address": "83.237.213.34:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4790.609446,
-    "checked_at": "2026-12-27T05:21:51.305076668Z"
-  },
-  {
-    "address": "80.72.21.44:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4806.098589,
-    "checked_at": "2026-12-27T05:20:16.561953586Z"
-  },
-  {
-    "address": "178.253.103.168:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4850.99074,
-    "checked_at": "2026-12-27T03:08:58.120237598Z"
-  },
-  {
-    "address": "103.17.215.9:20021",
-    "proxy_type": "socks5",
-    "latency_ms": 4859.365889000001,
-    "checked_at": "2026-12-27T01:53:14.700770044Z"
-  },
-  {
-    "address": "178.253.99.241:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4868.074971,
-    "checked_at": "2026-12-27T03:09:01.08826206Z"
-  },
-  {
-    "address": "188.132.150.233:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4890.915564,
-    "checked_at": "2026-12-27T03:24:06.139324403Z"
-  },
-  {
-    "address": "200.115.70.140:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4911.953358,
-    "checked_at": "2026-12-27T03:39:57.172780385Z"
-  },
-  {
-    "address": "194.61.234.161:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4942.513669,
-    "checked_at": "2026-12-27T03:35:23.486223716Z"
-  },
-  {
-    "address": "36.89.218.67:8081",
-    "proxy_type": "socks5",
-    "latency_ms": 4943.10592,
-    "checked_at": "2026-12-27T03:58:25.146928807Z"
-  },
-  {
-    "address": "185.218.203.69:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 4966.680493,
-    "checked_at": "2026-12-27T03:16:45.681190193Z"
-  },
-  {
-    "address": "93.100.249.194:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5021.772392,
-    "checked_at": "2026-12-27T05:29:32.073458675Z"
-  },
-  {
-    "address": "94.19.74.39:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5053.798954000001,
-    "checked_at": "2026-12-27T05:30:55.184695243Z"
-  },
-  {
-    "address": "88.84.204.217:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5080.126439,
-    "checked_at": "2026-12-27T05:25:15.171940383Z"
-  },
-  {
-    "address": "77.91.114.108:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5097.073721,
-    "checked_at": "2026-12-27T05:13:23.417740572Z"
-  },
-  {
-    "address": "129.222.104.48:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5110.043,
-    "checked_at": "2026-12-27T02:22:10.904414383Z"
-  },
-  {
-    "address": "37.49.224.167:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5152.047392,
-    "checked_at": "2026-12-27T03:59:48.677316058Z"
-  },
-  {
-    "address": "178.253.99.48:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5156.789545,
-    "checked_at": "2026-12-27T03:09:01.635197388Z"
-  },
-  {
-    "address": "123.136.128.178:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5183.467028,
-    "checked_at": "2026-12-27T02:19:33.927409034Z"
-  },
-  {
-    "address": "109.124.73.231:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5205.472968,
-    "checked_at": "2026-12-27T02:06:44.796131881Z"
-  },
-  {
-    "address": "5.200.77.186:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5213.797331000001,
-    "checked_at": "2026-12-27T04:42:10.191307783Z"
-  },
-  {
-    "address": "149.40.242.118:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5216.668506999999,
-    "checked_at": "2026-12-27T02:32:49.543122483Z"
-  },
-  {
-    "address": "194.9.233.171:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5234.196431,
-    "checked_at": "2026-12-27T03:35:32.244043859Z"
-  },
-  {
-    "address": "90.188.250.169:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5303.5403240000005,
-    "checked_at": "2026-12-27T05:26:58.892382811Z"
-  },
-  {
-    "address": "77.108.100.166:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5349.477793,
-    "checked_at": "2026-12-27T05:12:53.781387543Z"
-  },
-  {
-    "address": "178.183.91.132:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5419.429452,
-    "checked_at": "2026-12-27T03:08:23.801600627Z"
-  },
-  {
-    "address": "62.162.71.220:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5445.777396,
-    "checked_at": "2026-12-27T04:46:52.856670859Z"
-  },
-  {
-    "address": "95.189.109.115:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5460.723189,
-    "checked_at": "2026-12-27T05:31:29.448236902Z"
-  },
-  {
-    "address": "78.154.184.205:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5481.144807,
-    "checked_at": "2026-12-27T05:13:59.694485339Z"
-  },
-  {
-    "address": "177.20.181.224:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 5519.136151,
-    "checked_at": "2026-12-27T03:07:07.248336384Z"
+    "latency_ms": 1803.3502050000002,
+    "checked_at": "2026-12-27T09:27:51.219112642Z"
   },
   {
     "address": "178.253.99.68:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5523.580251,
-    "checked_at": "2026-12-27T03:08:57.016832543Z"
+    "latency_ms": 1816.6535900000001,
+    "checked_at": "2026-12-27T10:51:16.649613294Z"
+  },
+  {
+    "address": "95.64.176.90:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1828.506929,
+    "checked_at": "2026-12-27T13:13:28.717291434Z"
+  },
+  {
+    "address": "89.43.132.203:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1835.478475,
+    "checked_at": "2026-12-27T13:08:11.598669258Z"
+  },
+  {
+    "address": "189.231.70.151:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 1853.090634,
+    "checked_at": "2026-12-27T11:07:37.917396685Z"
   },
   {
     "address": "176.122.106.90:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5599.834629,
-    "checked_at": "2026-12-27T03:06:05.558159916Z"
+    "latency_ms": 1859.8116149999998,
+    "checked_at": "2026-12-27T10:48:27.029778959Z"
   },
   {
-    "address": "45.179.145.12:6080",
+    "address": "5.200.77.186:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5612.426648,
-    "checked_at": "2026-12-27T04:17:39.182554492Z"
+    "latency_ms": 1897.800028,
+    "checked_at": "2026-12-27T12:24:36.956344098Z"
   },
   {
-    "address": "102.0.38.8:1080",
+    "address": "95.64.183.46:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5632.589892,
-    "checked_at": "2026-12-27T01:46:34.899914721Z"
+    "latency_ms": 1948.3398379999999,
+    "checked_at": "2026-12-27T13:13:23.81141117Z"
   },
   {
-    "address": "45.71.109.152:1080",
+    "address": "177.247.9.82:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5654.0427070000005,
-    "checked_at": "2026-12-27T04:21:05.591326638Z"
+    "latency_ms": 1959.567356,
+    "checked_at": "2026-12-27T10:49:35.563119911Z"
   },
   {
-    "address": "36.92.193.99:1080",
+    "address": "49.150.29.227:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5656.8991510000005,
-    "checked_at": "2026-12-27T03:58:39.198032665Z"
+    "latency_ms": 1960.829645,
+    "checked_at": "2026-12-27T12:22:59.121134412Z"
   },
   {
-    "address": "168.253.92.93:10808",
+    "address": "203.99.63.97:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5684.615485,
-    "checked_at": "2026-12-27T02:45:51.964041066Z"
+    "latency_ms": 1972.9002209999999,
+    "checked_at": "2026-12-27T11:26:04.704796998Z"
   },
   {
-    "address": "86.110.194.159:1080",
+    "address": "103.4.95.90:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5687.370671,
-    "checked_at": "2026-12-27T05:23:58.765118944Z"
+    "latency_ms": 1979.9648869999999,
+    "checked_at": "2026-12-27T09:39:25.435114069Z"
   },
   {
-    "address": "47.247.129.166:1080",
+    "address": "167.99.3.26:6053",
     "proxy_type": "socks5",
-    "latency_ms": 5708.1543329999995,
-    "checked_at": "2026-12-27T04:37:18.222802284Z"
+    "latency_ms": 2078.378741,
+    "checked_at": "2026-12-27T10:27:30.296171168Z"
   },
   {
-    "address": "141.148.65.110:1081",
+    "address": "217.113.119.222:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5731.007619,
-    "checked_at": "2026-12-27T02:27:39.800721566Z"
+    "latency_ms": 2078.3862750000003,
+    "checked_at": "2026-12-27T11:32:12.781973213Z"
   },
   {
-    "address": "213.7.200.177:1080",
+    "address": "110.38.161.50:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5764.904847000001,
-    "checked_at": "2026-12-27T03:48:41.656240332Z"
+    "latency_ms": 2127.747864,
+    "checked_at": "2026-12-27T09:51:43.19130136Z"
   },
   {
-    "address": "47.247.131.98:1080",
+    "address": "142.190.83.132:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5789.072684,
-    "checked_at": "2026-12-27T04:37:27.788746426Z"
+    "latency_ms": 2133.014017,
+    "checked_at": "2026-12-27T10:10:46.673247758Z"
   },
   {
-    "address": "94.19.45.97:1080",
+    "address": "37.18.73.60:5566",
     "proxy_type": "socks5",
-    "latency_ms": 5802.432382,
-    "checked_at": "2026-12-27T05:30:55.698878493Z"
+    "latency_ms": 2151.3005390000003,
+    "checked_at": "2026-12-27T11:41:46.120488087Z"
   },
   {
-    "address": "203.99.54.238:1080",
+    "address": "103.239.201.50:58765",
     "proxy_type": "socks5",
-    "latency_ms": 5807.089051,
-    "checked_at": "2026-12-27T03:43:36.012574757Z"
+    "latency_ms": 2162.9272450000003,
+    "checked_at": "2026-12-27T09:38:29.404573995Z"
   },
   {
-    "address": "68.104.184.104:1080",
+    "address": "82.152.132.17:40000",
     "proxy_type": "socks5",
-    "latency_ms": 5830.267517,
-    "checked_at": "2026-12-27T05:05:38.478652656Z"
+    "latency_ms": 2181.246321,
+    "checked_at": "2026-12-27T13:02:36.307417331Z"
   },
   {
-    "address": "58.19.233.15:1080",
+    "address": "124.41.240.190:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5838.490201,
-    "checked_at": "2026-12-27T04:45:35.613143823Z"
+    "latency_ms": 2183.270863,
+    "checked_at": "2026-12-27T10:02:51.798669014Z"
   },
   {
-    "address": "72.195.34.35:27360",
+    "address": "80.68.183.166:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5873.000787,
-    "checked_at": "2026-12-27T05:12:25.198900459Z"
+    "latency_ms": 2220.006437,
+    "checked_at": "2026-12-27T13:01:52.612089987Z"
   },
   {
-    "address": "91.234.183.79:1080",
+    "address": "108.208.233.227:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5898.025688,
-    "checked_at": "2026-12-27T05:28:54.714948543Z"
+    "latency_ms": 2230.456835,
+    "checked_at": "2026-12-27T09:48:29.65390169Z"
   },
   {
-    "address": "188.17.153.86:11080",
+    "address": "182.95.139.60:1080",
     "proxy_type": "socks5",
-    "latency_ms": 5902.7109900000005,
-    "checked_at": "2026-12-27T03:24:41.606683736Z"
+    "latency_ms": 2266.0197970000004,
+    "checked_at": "2026-12-27T10:56:33.124572256Z"
   },
   {
-    "address": "212.252.73.120:1080",
+    "address": "45.198.11.115:1082",
     "proxy_type": "socks5",
-    "latency_ms": 5987.369807,
-    "checked_at": "2026-12-27T03:47:34.137127059Z"
+    "latency_ms": 2320.915947,
+    "checked_at": "2026-12-27T12:00:45.47527959Z"
   },
   {
-    "address": "130.61.203.78:443",
+    "address": "87.249.245.96:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6015.811173,
-    "checked_at": "2026-12-27T02:22:58.39230604Z"
+    "latency_ms": 2337.8645460000002,
+    "checked_at": "2026-12-27T13:06:11.535076131Z"
   },
   {
-    "address": "148.230.206.119:1080",
+    "address": "172.86.84.97:1081",
     "proxy_type": "socks5",
-    "latency_ms": 6032.116929,
-    "checked_at": "2026-12-27T02:32:02.923835506Z"
+    "latency_ms": 2349.7382500000003,
+    "checked_at": "2026-12-27T10:46:57.326889858Z"
   },
   {
-    "address": "46.97.43.162:1080",
+    "address": "165.16.192.205:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6080.513393,
-    "checked_at": "2026-12-27T04:35:00.289284977Z"
+    "latency_ms": 2356.15782,
+    "checked_at": "2026-12-27T10:25:24.61276246Z"
   },
   {
-    "address": "177.20.215.164:1080",
+    "address": "103.36.11.18:8199",
     "proxy_type": "socks5",
-    "latency_ms": 6126.257751,
-    "checked_at": "2026-12-27T03:07:02.933418533Z"
+    "latency_ms": 2360.193748,
+    "checked_at": "2026-12-27T09:39:23.36019181Z"
   },
   {
-    "address": "37.44.209.68:1080",
+    "address": "103.197.241.209:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6136.487611,
-    "checked_at": "2026-12-27T03:59:47.918983078Z"
+    "latency_ms": 2365.3233990000003,
+    "checked_at": "2026-12-27T09:37:28.538556135Z"
   },
   {
-    "address": "104.248.151.220:57554",
+    "address": "78.26.220.137:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6171.727543,
-    "checked_at": "2026-12-27T02:04:50.709243203Z"
+    "latency_ms": 2377.7521340000003,
+    "checked_at": "2026-12-27T12:55:35.587946967Z"
   },
   {
-    "address": "97.68.153.2:1080",
+    "address": "103.236.190.197:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6189.948573,
-    "checked_at": "2026-12-27T05:32:03.125279316Z"
+    "latency_ms": 2382.33628,
+    "checked_at": "2026-12-27T09:38:27.005858522Z"
   },
   {
-    "address": "80.72.180.122:1080",
+    "address": "177.253.115.250:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6281.094348,
-    "checked_at": "2026-12-27T05:20:20.561926919Z"
+    "latency_ms": 2383.5508729999997,
+    "checked_at": "2026-12-27T10:49:37.205430661Z"
   },
   {
-    "address": "5.255.117.250:1080",
+    "address": "46.174.120.163:8090",
     "proxy_type": "socks5",
-    "latency_ms": 6304.19818,
-    "checked_at": "2026-12-27T04:42:18.701552624Z"
+    "latency_ms": 2386.309049,
+    "checked_at": "2026-12-27T12:15:59.004833693Z"
   },
   {
-    "address": "47.247.130.178:1080",
+    "address": "203.189.152.79:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6332.624137,
-    "checked_at": "2026-12-27T04:37:26.386402687Z"
+    "latency_ms": 2394.553325,
+    "checked_at": "2026-12-27T11:25:48.700301523Z"
   },
   {
-    "address": "138.252.191.114:1080",
+    "address": "197.211.1.66:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6385.16905,
-    "checked_at": "2026-12-27T02:24:59.170274601Z"
+    "latency_ms": 2416.321472,
+    "checked_at": "2026-12-27T11:19:55.743447133Z"
   },
   {
-    "address": "41.72.199.245:1080",
+    "address": "96.9.88.28:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6402.715423,
-    "checked_at": "2026-12-27T04:06:22.096538668Z"
+    "latency_ms": 2422.373141,
+    "checked_at": "2026-12-27T13:13:37.908422298Z"
+  },
+  {
+    "address": "213.6.241.27:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2426.919061,
+    "checked_at": "2026-12-27T11:31:14.231433503Z"
+  },
+  {
+    "address": "113.176.131.113:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2466.910046,
+    "checked_at": "2026-12-27T09:53:10.242363345Z"
+  },
+  {
+    "address": "31.211.142.115:8192",
+    "proxy_type": "socks5",
+    "latency_ms": 2468.521008,
+    "checked_at": "2026-12-27T11:38:23.342229206Z"
+  },
+  {
+    "address": "184.183.151.89:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2522.042098,
+    "checked_at": "2026-12-27T10:57:11.176171897Z"
+  },
+  {
+    "address": "195.95.151.252:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2533.334773,
+    "checked_at": "2026-12-27T11:19:30.359639636Z"
+  },
+  {
+    "address": "177.21.4.239:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2535.654277,
+    "checked_at": "2026-12-27T10:49:20.274319587Z"
+  },
+  {
+    "address": "217.67.182.6:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2559.100435,
+    "checked_at": "2026-12-27T11:32:38.224225893Z"
+  },
+  {
+    "address": "177.253.195.147:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2570.786646,
+    "checked_at": "2026-12-27T10:49:39.686547386Z"
+  },
+  {
+    "address": "206.246.26.1:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2579.860037,
+    "checked_at": "2026-12-27T11:27:53.078661276Z"
+  },
+  {
+    "address": "78.110.158.176:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2582.331892,
+    "checked_at": "2026-12-27T12:55:14.59407906Z"
+  },
+  {
+    "address": "47.247.129.186:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2585.159066,
+    "checked_at": "2026-12-27T12:19:47.275342629Z"
+  },
+  {
+    "address": "57.128.231.218:1009",
+    "proxy_type": "socks5",
+    "latency_ms": 2599.86811,
+    "checked_at": "2026-12-27T12:27:58.536853311Z"
+  },
+  {
+    "address": "118.179.205.174:2080",
+    "proxy_type": "socks5",
+    "latency_ms": 2621.853638,
+    "checked_at": "2026-12-27T09:58:15.926326811Z"
+  },
+  {
+    "address": "89.121.205.186:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2643.272634,
+    "checked_at": "2026-12-27T13:06:59.422874819Z"
+  },
+  {
+    "address": "177.68.149.141:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2649.6469190000003,
+    "checked_at": "2026-12-27T10:49:56.507846661Z"
+  },
+  {
+    "address": "200.115.70.140:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2658.199282,
+    "checked_at": "2026-12-27T11:22:41.487889555Z"
+  },
+  {
+    "address": "47.247.129.142:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2674.048382,
+    "checked_at": "2026-12-27T12:19:46.633034435Z"
+  },
+  {
+    "address": "163.53.204.178:9813",
+    "proxy_type": "socks5",
+    "latency_ms": 2678.465594,
+    "checked_at": "2026-12-27T10:24:52.893876082Z"
+  },
+  {
+    "address": "171.253.94.71:1081",
+    "proxy_type": "socks5",
+    "latency_ms": 2721.0791639999998,
+    "checked_at": "2026-12-27T10:43:18.480315737Z"
+  },
+  {
+    "address": "186.219.210.255:7080",
+    "proxy_type": "socks5",
+    "latency_ms": 2727.718233,
+    "checked_at": "2026-12-27T11:05:27.916961804Z"
+  },
+  {
+    "address": "61.91.180.10:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2730.005557,
+    "checked_at": "2026-12-27T12:28:50.516744167Z"
+  },
+  {
+    "address": "202.5.39.14:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2738.087273,
+    "checked_at": "2026-12-27T11:24:55.345741075Z"
+  },
+  {
+    "address": "180.148.4.168:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2751.085806,
+    "checked_at": "2026-12-27T10:53:37.278893217Z"
   },
   {
     "address": "47.247.131.42:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6452.980896,
-    "checked_at": "2026-12-27T04:37:28.185842712Z"
+    "latency_ms": 2767.091083,
+    "checked_at": "2026-12-27T12:19:46.43476164Z"
   },
   {
-    "address": "102.0.36.82:1080",
+    "address": "41.222.187.181:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6498.136582,
-    "checked_at": "2026-12-27T01:46:35.250903735Z"
+    "latency_ms": 2776.0078310000004,
+    "checked_at": "2026-12-27T11:48:22.907959766Z"
+  },
+  {
+    "address": "195.91.129.101:1337",
+    "proxy_type": "socks5",
+    "latency_ms": 2814.482867,
+    "checked_at": "2026-12-27T11:19:24.823850314Z"
+  },
+  {
+    "address": "47.247.129.218:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2864.48128,
+    "checked_at": "2026-12-27T12:19:48.110292166Z"
+  },
+  {
+    "address": "167.99.3.26:5086",
+    "proxy_type": "socks5",
+    "latency_ms": 2880.483039,
+    "checked_at": "2026-12-27T10:27:26.433900769Z"
+  },
+  {
+    "address": "61.142.113.42:6666",
+    "proxy_type": "socks5",
+    "latency_ms": 2934.795432,
+    "checked_at": "2026-12-27T12:28:40.362636976Z"
+  },
+  {
+    "address": "148.230.206.119:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2986.082529,
+    "checked_at": "2026-12-27T10:14:33.228334486Z"
+  },
+  {
+    "address": "110.34.1.148:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 2995.57064,
+    "checked_at": "2026-12-27T09:51:43.857439477Z"
+  },
+  {
+    "address": "93.100.249.194:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3005.517479,
+    "checked_at": "2026-12-27T13:11:15.950814161Z"
+  },
+  {
+    "address": "102.17.39.31:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3023.439696,
+    "checked_at": "2026-12-27T09:28:44.306595869Z"
+  },
+  {
+    "address": "178.253.99.48:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3034.158285,
+    "checked_at": "2026-12-27T10:51:17.459399389Z"
+  },
+  {
+    "address": "78.107.58.51:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3039.376627,
+    "checked_at": "2026-12-27T12:55:07.904480254Z"
+  },
+  {
+    "address": "193.233.86.198:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3061.263157,
+    "checked_at": "2026-12-27T11:15:46.970415718Z"
+  },
+  {
+    "address": "78.154.184.205:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3077.290239,
+    "checked_at": "2026-12-27T12:55:30.328420827Z"
+  },
+  {
+    "address": "154.57.220.106:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3126.807695,
+    "checked_at": "2026-12-27T10:18:02.133787901Z"
+  },
+  {
+    "address": "192.232.48.20:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3133.939231,
+    "checked_at": "2026-12-27T11:12:29.438006764Z"
+  },
+  {
+    "address": "178.158.198.212:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3136.593925,
+    "checked_at": "2026-12-27T10:50:32.846139636Z"
+  },
+  {
+    "address": "212.112.115.211:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3142.3575,
+    "checked_at": "2026-12-27T11:29:33.634866354Z"
+  },
+  {
+    "address": "82.144.219.59:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3217.8696480000003,
+    "checked_at": "2026-12-27T13:02:35.281922594Z"
+  },
+  {
+    "address": "46.99.132.148:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3261.3237910000003,
+    "checked_at": "2026-12-27T12:17:21.328966848Z"
+  },
+  {
+    "address": "102.0.10.16:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3269.218578,
+    "checked_at": "2026-12-27T09:28:16.391770375Z"
+  },
+  {
+    "address": "82.114.56.99:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3326.414811,
+    "checked_at": "2026-12-27T13:02:34.254725874Z"
+  },
+  {
+    "address": "104.248.151.220:57554",
+    "proxy_type": "socks5",
+    "latency_ms": 3328.258038,
+    "checked_at": "2026-12-27T09:46:47.664230784Z"
+  },
+  {
+    "address": "47.247.46.242:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3330.4460520000002,
+    "checked_at": "2026-12-27T12:19:53.358886715Z"
+  },
+  {
+    "address": "197.211.242.45:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3336.0927930000003,
+    "checked_at": "2026-12-27T11:19:52.545005849Z"
+  },
+  {
+    "address": "166.108.136.193:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3339.7737389999998,
+    "checked_at": "2026-12-27T10:25:58.840838117Z"
+  },
+  {
+    "address": "31.128.238.62:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3350.2359300000003,
+    "checked_at": "2026-12-27T11:38:03.457390527Z"
+  },
+  {
+    "address": "91.225.170.25:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3357.225524,
+    "checked_at": "2026-12-27T13:10:11.739677703Z"
+  },
+  {
+    "address": "164.160.137.40:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3401.9215919999997,
+    "checked_at": "2026-12-27T10:24:54.226746398Z"
+  },
+  {
+    "address": "114.131.76.65:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3429.490969,
+    "checked_at": "2026-12-27T09:53:49.45158008Z"
+  },
+  {
+    "address": "167.99.3.26:5193",
+    "proxy_type": "socks5",
+    "latency_ms": 3471.536318,
+    "checked_at": "2026-12-27T10:27:25.17251177Z"
+  },
+  {
+    "address": "187.8.239.138:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3562.64185,
+    "checked_at": "2026-12-27T11:06:21.652038057Z"
+  },
+  {
+    "address": "177.20.183.4:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3575.806588,
+    "checked_at": "2026-12-27T10:49:19.85608882Z"
+  },
+  {
+    "address": "176.35.25.216:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3589.379234,
+    "checked_at": "2026-12-27T10:48:53.853474679Z"
+  },
+  {
+    "address": "115.74.200.4:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3600.4537819999996,
+    "checked_at": "2026-12-27T09:55:04.45267573Z"
+  },
+  {
+    "address": "202.142.153.220:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3609.818255,
+    "checked_at": "2026-12-27T11:24:24.747914276Z"
+  },
+  {
+    "address": "83.237.92.106:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3625.509217,
+    "checked_at": "2026-12-27T13:03:31.961013424Z"
+  },
+  {
+    "address": "170.79.249.125:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3638.996616,
+    "checked_at": "2026-12-27T10:41:05.557161897Z"
+  },
+  {
+    "address": "163.47.37.190:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3653.70374,
+    "checked_at": "2026-12-27T10:24:43.601380693Z"
+  },
+  {
+    "address": "118.69.32.171:20000",
+    "proxy_type": "socks5",
+    "latency_ms": 3670.463304,
+    "checked_at": "2026-12-27T09:58:26.89644645Z"
+  },
+  {
+    "address": "47.247.129.162:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3670.796078,
+    "checked_at": "2026-12-27T12:19:47.705557091Z"
+  },
+  {
+    "address": "202.5.56.148:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3697.955996,
+    "checked_at": "2026-12-27T11:24:58.725021611Z"
+  },
+  {
+    "address": "79.98.34.73:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3724.7765080000004,
+    "checked_at": "2026-12-27T12:56:13.087429264Z"
+  },
+  {
+    "address": "103.157.23.220:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3755.197327,
+    "checked_at": "2026-12-27T09:33:33.032612233Z"
+  },
+  {
+    "address": "178.253.99.241:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3769.0630419999998,
+    "checked_at": "2026-12-27T10:51:12.463815386Z"
+  },
+  {
+    "address": "80.98.239.126:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3782.937024,
+    "checked_at": "2026-12-27T13:02:11.610523314Z"
+  },
+  {
+    "address": "188.132.249.148:2026",
+    "proxy_type": "socks5",
+    "latency_ms": 3785.0889690000004,
+    "checked_at": "2026-12-27T11:06:48.181247766Z"
+  },
+  {
+    "address": "89.43.133.169:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3794.33259,
+    "checked_at": "2026-12-27T13:08:20.343675098Z"
+  },
+  {
+    "address": "223.25.109.146:8199",
+    "proxy_type": "socks5",
+    "latency_ms": 3794.9954249999996,
+    "checked_at": "2026-12-27T11:34:20.279266585Z"
+  },
+  {
+    "address": "102.207.252.20:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3796.3911829999997,
+    "checked_at": "2026-12-27T09:29:12.995228972Z"
+  },
+  {
+    "address": "91.106.247.198:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3812.820425,
+    "checked_at": "2026-12-27T13:08:36.621725742Z"
+  },
+  {
+    "address": "213.27.29.153:51000",
+    "proxy_type": "socks5",
+    "latency_ms": 3821.481849,
+    "checked_at": "2026-12-27T11:31:04.134209676Z"
+  },
+  {
+    "address": "191.243.65.175:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3850.946032,
+    "checked_at": "2026-12-27T11:11:39.17568281Z"
+  },
+  {
+    "address": "145.255.239.78:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3858.4039030000004,
+    "checked_at": "2026-12-27T10:13:07.149373163Z"
+  },
+  {
+    "address": "61.247.178.146:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3867.4534879999997,
+    "checked_at": "2026-12-27T12:28:49.662348524Z"
+  },
+  {
+    "address": "167.99.3.26:7602",
+    "proxy_type": "socks5",
+    "latency_ms": 3887.039295,
+    "checked_at": "2026-12-27T10:27:37.210185946Z"
+  },
+  {
+    "address": "103.174.126.22:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3891.007595,
+    "checked_at": "2026-12-27T09:35:50.099599914Z"
+  },
+  {
+    "address": "45.61.188.134:44499",
+    "proxy_type": "socks5",
+    "latency_ms": 3943.09769,
+    "checked_at": "2026-12-27T12:03:20.251009343Z"
+  },
+  {
+    "address": "62.220.49.233:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3944.430534,
+    "checked_at": "2026-12-27T12:29:42.364308652Z"
+  },
+  {
+    "address": "90.151.107.14:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 3998.4246709999998,
+    "checked_at": "2026-12-27T13:08:34.60085747Z"
+  },
+  {
+    "address": "97.68.153.2:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4005.136724,
+    "checked_at": "2026-12-27T13:13:46.122036538Z"
+  },
+  {
+    "address": "185.143.176.162:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4008.417322,
+    "checked_at": "2026-12-27T10:57:43.5143762Z"
+  },
+  {
+    "address": "192.82.55.118:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4021.5059589999996,
+    "checked_at": "2026-12-27T11:12:55.519647177Z"
+  },
+  {
+    "address": "188.232.115.151:8083",
+    "proxy_type": "socks5",
+    "latency_ms": 4035.0966909999997,
+    "checked_at": "2026-12-27T11:07:11.798976093Z"
+  },
+  {
+    "address": "190.94.212.255:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4050.72071,
+    "checked_at": "2026-12-27T11:11:17.159832435Z"
+  },
+  {
+    "address": "110.34.2.40:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4078.248554,
+    "checked_at": "2026-12-27T09:51:47.392435207Z"
+  },
+  {
+    "address": "175.29.184.187:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4087.69399,
+    "checked_at": "2026-12-27T10:48:15.13427794Z"
+  },
+  {
+    "address": "43.252.238.252:69",
+    "proxy_type": "socks5",
+    "latency_ms": 4095.648612,
+    "checked_at": "2026-12-27T11:50:48.821752172Z"
+  },
+  {
+    "address": "5.255.117.250:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4110.818234,
+    "checked_at": "2026-12-27T12:24:51.119638667Z"
+  },
+  {
+    "address": "192.254.65.12:10808",
+    "proxy_type": "socks5",
+    "latency_ms": 4130.376259000001,
+    "checked_at": "2026-12-27T11:12:39.581010566Z"
+  },
+  {
+    "address": "171.253.94.71:1093",
+    "proxy_type": "socks5",
+    "latency_ms": 4185.085675,
+    "checked_at": "2026-12-27T10:43:14.512937402Z"
+  },
+  {
+    "address": "89.188.124.8:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4222.644043,
+    "checked_at": "2026-12-27T13:07:17.384182746Z"
+  },
+  {
+    "address": "148.230.242.66:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4229.550658,
+    "checked_at": "2026-12-27T10:14:29.14409092Z"
+  },
+  {
+    "address": "129.222.104.48:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4268.894843,
+    "checked_at": "2026-12-27T10:04:10.193691292Z"
+  },
+  {
+    "address": "194.44.255.112:8090",
+    "proxy_type": "socks5",
+    "latency_ms": 4286.521966,
+    "checked_at": "2026-12-27T11:18:02.009895652Z"
+  },
+  {
+    "address": "178.210.130.125:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4305.170608,
+    "checked_at": "2026-12-27T10:51:03.354775874Z"
+  },
+  {
+    "address": "152.70.237.238:3128",
+    "proxy_type": "socks5",
+    "latency_ms": 4351.211270000001,
+    "checked_at": "2026-12-27T10:16:49.226584919Z"
+  },
+  {
+    "address": "47.247.130.230:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4353.796945,
+    "checked_at": "2026-12-27T12:19:51.340274079Z"
+  },
+  {
+    "address": "177.253.216.26:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4444.837106,
+    "checked_at": "2026-12-27T10:49:42.154765916Z"
+  },
+  {
+    "address": "160.119.151.50:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4447.218533,
+    "checked_at": "2026-12-27T10:22:46.397907775Z"
+  },
+  {
+    "address": "129.222.104.137:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4463.209895,
+    "checked_at": "2026-12-27T10:04:02.737261489Z"
+  },
+  {
+    "address": "91.237.241.106:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4467.475576,
+    "checked_at": "2026-12-27T13:10:34.528132568Z"
+  },
+  {
+    "address": "113.176.118.150:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4475.988688,
+    "checked_at": "2026-12-27T09:53:17.606339205Z"
+  },
+  {
+    "address": "118.179.155.202:9090",
+    "proxy_type": "socks5",
+    "latency_ms": 4484.885822,
+    "checked_at": "2026-12-27T09:58:22.629336173Z"
+  },
+  {
+    "address": "5.58.131.22:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4518.900824,
+    "checked_at": "2026-12-27T12:24:54.705109182Z"
+  },
+  {
+    "address": "46.200.3.85:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4543.86695,
+    "checked_at": "2026-12-27T12:16:06.013358773Z"
+  },
+  {
+    "address": "176.241.182.72:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4546.991494,
+    "checked_at": "2026-12-27T10:48:48.218499864Z"
+  },
+  {
+    "address": "61.7.143.134:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4554.610513,
+    "checked_at": "2026-12-27T12:28:46.51452072Z"
+  },
+  {
+    "address": "47.247.130.10:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4578.561356,
+    "checked_at": "2026-12-27T12:19:44.526310127Z"
+  },
+  {
+    "address": "110.76.144.112:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4586.633331,
+    "checked_at": "2026-12-27T09:51:56.77835278Z"
   },
   {
     "address": "200.114.67.57:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6502.396707,
-    "checked_at": "2026-12-27T03:39:58.167109832Z"
+    "latency_ms": 4593.113805,
+    "checked_at": "2026-12-27T11:22:42.984459562Z"
   },
   {
-    "address": "185.181.111.160:1080",
+    "address": "36.37.224.122:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6548.327521,
-    "checked_at": "2026-12-27T03:16:10.849841604Z"
+    "latency_ms": 4602.895299,
+    "checked_at": "2026-12-27T11:40:42.458548464Z"
   },
   {
-    "address": "118.179.136.122:9090",
+    "address": "222.252.11.60:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6607.729856,
-    "checked_at": "2026-12-27T02:16:18.099706448Z"
+    "latency_ms": 4610.072695000001,
+    "checked_at": "2026-12-27T11:33:47.507979814Z"
   },
   {
-    "address": "57.128.231.218:1007",
+    "address": "194.186.5.83:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6620.411131,
-    "checked_at": "2026-12-27T04:45:25.60622514Z"
+    "latency_ms": 4636.803271,
+    "checked_at": "2026-12-27T11:17:44.416469021Z"
   },
   {
-    "address": "138.3.218.141:54261",
+    "address": "83.237.11.138:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6668.19545,
-    "checked_at": "2026-12-27T02:24:59.956803964Z"
+    "latency_ms": 4639.343656,
+    "checked_at": "2026-12-27T13:03:37.616078477Z"
   },
   {
-    "address": "137.63.233.122:1080",
+    "address": "124.248.177.44:1080",
     "proxy_type": "socks5",
-    "latency_ms": 6826.965263,
-    "checked_at": "2026-12-27T02:24:26.844625677Z"
+    "latency_ms": 4673.806071,
+    "checked_at": "2026-12-27T10:02:46.927434776Z"
   },
   {
-    "address": "102.0.42.122:1080",
+    "address": "119.46.180.250:1080",
     "proxy_type": "socks5",
-    "latency_ms": 7016.065085,
-    "checked_at": "2026-12-27T01:46:36.692805591Z"
+    "latency_ms": 4690.551818,
+    "checked_at": "2026-12-27T09:58:57.216931908Z"
   },
   {
-    "address": "176.215.246.216:1080",
+    "address": "47.247.130.18:1080",
     "proxy_type": "socks5",
-    "latency_ms": 7021.115696,
-    "checked_at": "2026-12-27T03:06:27.960822367Z"
+    "latency_ms": 4696.4029900000005,
+    "checked_at": "2026-12-27T12:19:46.081216489Z"
   },
   {
-    "address": "43.242.227.10:9051",
+    "address": "177.47.137.102:1080",
     "proxy_type": "socks5",
-    "latency_ms": 7076.758553000001,
-    "checked_at": "2026-12-27T04:08:10.606381044Z"
+    "latency_ms": 4698.016804,
+    "checked_at": "2026-12-27T10:49:55.855966485Z"
   },
   {
-    "address": "185.173.179.184:34567",
+    "address": "138.255.231.124:1080",
     "proxy_type": "socks5",
-    "latency_ms": 7136.095952,
-    "checked_at": "2026-12-27T03:15:59.130232945Z"
+    "latency_ms": 4737.598052,
+    "checked_at": "2026-12-27T10:07:22.913271673Z"
   },
   {
-    "address": "41.220.236.162:1080",
+    "address": "171.253.94.71:1090",
     "proxy_type": "socks5",
-    "latency_ms": 7146.966555,
-    "checked_at": "2026-12-27T04:05:49.849682626Z"
+    "latency_ms": 4750.705583,
+    "checked_at": "2026-12-27T10:43:20.570077476Z"
   },
   {
-    "address": "57.128.231.218:1005",
+    "address": "103.144.174.124:1080",
     "proxy_type": "socks5",
-    "latency_ms": 7155.584253,
-    "checked_at": "2026-12-27T04:45:25.818932942Z"
+    "latency_ms": 4751.677955,
+    "checked_at": "2026-12-27T09:31:59.406770999Z"
   },
   {
-    "address": "185.17.134.5:1080",
+    "address": "91.234.183.79:1080",
     "proxy_type": "socks5",
-    "latency_ms": 7351.54512,
-    "checked_at": "2026-12-27T03:15:31.988334275Z"
+    "latency_ms": 4777.473895,
+    "checked_at": "2026-12-27T13:10:28.010758004Z"
   },
   {
-    "address": "47.247.129.238:1080",
+    "address": "41.72.197.222:1080",
     "proxy_type": "socks5",
-    "latency_ms": 7495.019181,
-    "checked_at": "2026-12-27T04:37:21.384277102Z"
+    "latency_ms": 4794.372004,
+    "checked_at": "2026-12-27T11:48:58.859311709Z"
+  },
+  {
+    "address": "45.234.16.129:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4801.636562,
+    "checked_at": "2026-12-27T12:01:48.070768922Z"
+  },
+  {
+    "address": "185.199.81.66:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4816.067597,
+    "checked_at": "2026-12-27T10:58:59.713717665Z"
+  },
+  {
+    "address": "206.135.52.21:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 4851.159616,
+    "checked_at": "2026-12-27T11:27:29.989956875Z"
   },
   {
     "address": "91.122.216.160:10888",
     "proxy_type": "socks5",
-    "latency_ms": 7759.406797000001,
-    "checked_at": "2026-12-27T05:27:10.470387636Z"
+    "latency_ms": 4860.553175,
+    "checked_at": "2026-12-27T13:08:47.806185363Z"
   },
   {
-    "address": "182.184.30.96:1080",
+    "address": "47.247.130.250:1080",
     "proxy_type": "socks5",
-    "latency_ms": 8204.898073,
-    "checked_at": "2026-12-27T03:13:26.074962377Z"
+    "latency_ms": 4870.954433,
+    "checked_at": "2026-12-27T12:19:52.2229207Z"
   },
   {
-    "address": "138.2.216.186:1080",
+    "address": "117.250.26.169:1080",
     "proxy_type": "socks5",
-    "latency_ms": 8326.32971,
-    "checked_at": "2026-12-27T02:24:49.825440747Z"
+    "latency_ms": 4894.649341,
+    "checked_at": "2026-12-27T09:57:36.716698905Z"
   },
   {
-    "address": "47.247.129.182:1080",
+    "address": "85.172.81.216:1080",
     "proxy_type": "socks5",
-    "latency_ms": 8327.624593999999,
-    "checked_at": "2026-12-27T04:37:21.333466594Z"
+    "latency_ms": 4895.641588,
+    "checked_at": "2026-12-27T13:04:43.920564253Z"
   },
   {
-    "address": "158.101.99.182:1080",
+    "address": "89.175.193.86:1080",
     "proxy_type": "socks5",
-    "latency_ms": 8483.756405999999,
-    "checked_at": "2026-12-27T02:39:26.597434577Z"
+    "latency_ms": 4902.132659,
+    "checked_at": "2026-12-27T13:07:17.918027934Z"
   },
   {
-    "address": "47.247.130.154:1080",
+    "address": "193.33.157.101:1080",
     "proxy_type": "socks5",
-    "latency_ms": 8483.921345,
-    "checked_at": "2026-12-27T04:37:22.888669709Z"
+    "latency_ms": 5048.138723,
+    "checked_at": "2026-12-27T11:16:03.496051166Z"
   },
   {
-    "address": "179.253.66.78:1080",
+    "address": "93.118.106.103:1080",
     "proxy_type": "socks5",
-    "latency_ms": 8652.871536999999,
-    "checked_at": "2026-12-27T03:09:37.582477114Z"
+    "latency_ms": 5103.998764,
+    "checked_at": "2026-12-27T13:11:14.230941718Z"
   },
   {
-    "address": "161.97.78.86:1080",
+    "address": "5.167.171.79:1080",
     "proxy_type": "socks5",
-    "latency_ms": 8728.035329,
-    "checked_at": "2026-12-27T02:41:44.050644906Z"
-  },
-  {
-    "address": "167.99.3.26:6873",
-    "proxy_type": "socks5",
-    "latency_ms": 8840.584244,
-    "checked_at": "2026-12-27T02:45:10.071431867Z"
-  },
-  {
-    "address": "167.99.3.26:7371",
-    "proxy_type": "socks5",
-    "latency_ms": 9251.641526,
-    "checked_at": "2026-12-27T02:45:10.758123148Z"
-  },
-  {
-    "address": "160.187.1.225:9050",
-    "proxy_type": "socks5",
-    "latency_ms": 9387.539758,
-    "checked_at": "2026-12-27T02:40:27.485967701Z"
-  },
-  {
-    "address": "167.99.3.26:7326",
-    "proxy_type": "socks5",
-    "latency_ms": 9621.55746,
-    "checked_at": "2026-12-27T02:45:11.045450572Z"
-  },
-  {
-    "address": "47.85.9.228:10800",
-    "proxy_type": "socks5",
-    "latency_ms": 9962.400547,
-    "checked_at": "2026-12-27T04:39:13.019933082Z"
-  },
-  {
-    "address": "154.12.90.47:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 10371.482279,
-    "checked_at": "2026-12-27T02:34:43.24816868Z"
-  },
-  {
-    "address": "167.99.3.26:6465",
-    "proxy_type": "socks5",
-    "latency_ms": 10468.812911,
-    "checked_at": "2026-12-27T02:45:10.678686215Z"
-  },
-  {
-    "address": "83.97.79.114:8443",
-    "proxy_type": "socks5",
-    "latency_ms": 10505.707166,
-    "checked_at": "2026-12-27T05:22:24.035863357Z"
-  },
-  {
-    "address": "167.99.3.26:6666",
-    "proxy_type": "socks5",
-    "latency_ms": 10775.689007,
-    "checked_at": "2026-12-27T02:45:10.474649918Z"
-  },
-  {
-    "address": "177.253.163.98:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 10829.315309,
-    "checked_at": "2026-12-27T03:07:27.108667938Z"
-  },
-  {
-    "address": "167.99.3.26:6475",
-    "proxy_type": "socks5",
-    "latency_ms": 10951.866225,
-    "checked_at": "2026-12-27T02:45:11.320419646Z"
-  },
-  {
-    "address": "45.114.63.131:9100",
-    "proxy_type": "socks5",
-    "latency_ms": 11228.838189999999,
-    "checked_at": "2026-12-27T04:08:45.649827605Z"
-  },
-  {
-    "address": "111.119.162.248:10971",
-    "proxy_type": "socks5",
-    "latency_ms": 11303.091279,
-    "checked_at": "2026-12-27T02:10:19.53903601Z"
-  },
-  {
-    "address": "217.171.94.166:1081",
-    "proxy_type": "socks5",
-    "latency_ms": 11596.605825999999,
-    "checked_at": "2026-12-27T03:50:05.501794436Z"
-  },
-  {
-    "address": "178.253.111.66:1080",
-    "proxy_type": "socks5",
-    "latency_ms": 12046.112647,
-    "checked_at": "2026-12-27T03:09:02.830444554Z"
+    "latency_ms": 5117.748124000001,
+    "checked_at": "2026-12-27T12:23:53.236340353Z"
   },
   {
     "address": "57.128.231.218:1008",
     "proxy_type": "socks5",
-    "latency_ms": 12121.598639,
-    "checked_at": "2026-12-27T04:45:31.21078584Z"
+    "latency_ms": 5155.051646999999,
+    "checked_at": "2026-12-27T12:28:01.156584244Z"
   },
   {
-    "address": "18.118.217.55:1080",
+    "address": "102.0.11.70:1080",
     "proxy_type": "socks5",
-    "latency_ms": 12620.930376,
-    "checked_at": "2026-12-27T03:09:58.252336455Z"
+    "latency_ms": 5162.1912520000005,
+    "checked_at": "2026-12-27T09:28:19.193841698Z"
   },
   {
-    "address": "34.124.190.108:8080",
+    "address": "175.107.30.110:1080",
     "proxy_type": "socks5",
-    "latency_ms": 13307.928139,
-    "checked_at": "2026-12-27T03:56:49.574937229Z"
+    "latency_ms": 5182.159347,
+    "checked_at": "2026-12-27T10:48:07.156928262Z"
   },
   {
-    "address": "104.36.66.80:40000",
+    "address": "47.247.130.34:1080",
     "proxy_type": "socks5",
-    "latency_ms": 13518.279492,
-    "checked_at": "2026-12-27T02:05:34.767535684Z"
+    "latency_ms": 5228.837895,
+    "checked_at": "2026-12-27T12:19:47.445632035Z"
   },
   {
-    "address": "83.150.218.117:1080",
+    "address": "37.53.66.116:1080",
     "proxy_type": "socks5",
-    "latency_ms": 13778.010827999999,
-    "checked_at": "2026-12-27T05:21:48.259154438Z"
+    "latency_ms": 5237.236519,
+    "checked_at": "2026-12-27T11:42:34.421256276Z"
   },
   {
-    "address": "23.141.116.9:9000",
+    "address": "176.197.114.86:1080",
     "proxy_type": "socks5",
-    "latency_ms": 13836.941321,
-    "checked_at": "2026-12-27T03:52:03.994699565Z"
+    "latency_ms": 5243.858755,
+    "checked_at": "2026-12-27T10:48:40.8374825Z"
+  },
+  {
+    "address": "177.253.252.44:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5250.859204,
+    "checked_at": "2026-12-27T10:49:44.022397515Z"
+  },
+  {
+    "address": "84.241.16.13:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5270.0404770000005,
+    "checked_at": "2026-12-27T13:04:11.007122222Z"
+  },
+  {
+    "address": "154.70.249.249:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5271.921192,
+    "checked_at": "2026-12-27T10:18:23.069196312Z"
+  },
+  {
+    "address": "187.251.248.13:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5289.768985000001,
+    "checked_at": "2026-12-27T11:06:14.990775431Z"
+  },
+  {
+    "address": "154.126.213.152:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5294.940516,
+    "checked_at": "2026-12-27T10:17:02.129019927Z"
+  },
+  {
+    "address": "181.129.74.58:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5302.188667,
+    "checked_at": "2026-12-27T10:54:34.914021251Z"
+  },
+  {
+    "address": "58.48.84.30:7302",
+    "proxy_type": "socks5",
+    "latency_ms": 5338.986067000001,
+    "checked_at": "2026-12-27T12:28:35.841750765Z"
+  },
+  {
+    "address": "41.220.236.162:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5385.421498000001,
+    "checked_at": "2026-12-27T11:48:24.144919715Z"
+  },
+  {
+    "address": "47.247.129.250:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5429.297702999999,
+    "checked_at": "2026-12-27T12:19:45.353999796Z"
+  },
+  {
+    "address": "41.72.199.245:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5446.2407299999995,
+    "checked_at": "2026-12-27T11:49:01.156252951Z"
+  },
+  {
+    "address": "194.44.116.31:8090",
+    "proxy_type": "socks5",
+    "latency_ms": 5504.839778,
+    "checked_at": "2026-12-27T11:18:01.984931108Z"
+  },
+  {
+    "address": "185.98.2.220:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5523.064435,
+    "checked_at": "2026-12-27T11:05:05.039425302Z"
+  },
+  {
+    "address": "193.135.146.129:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5523.931146,
+    "checked_at": "2026-12-27T11:13:07.705160972Z"
+  },
+  {
+    "address": "148.230.146.98:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5566.483194,
+    "checked_at": "2026-12-27T10:14:29.234671767Z"
+  },
+  {
+    "address": "72.201.182.119:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5598.502832,
+    "checked_at": "2026-12-27T12:54:15.160747826Z"
+  },
+  {
+    "address": "150.228.196.104:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5599.4993380000005,
+    "checked_at": "2026-12-27T10:16:02.483800864Z"
+  },
+  {
+    "address": "177.26.117.41:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5629.163353,
+    "checked_at": "2026-12-27T10:49:50.708977116Z"
+  },
+  {
+    "address": "62.162.197.140:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5646.39393,
+    "checked_at": "2026-12-27T12:29:26.52540907Z"
+  },
+  {
+    "address": "118.179.93.24:9090",
+    "proxy_type": "socks5",
+    "latency_ms": 5648.257339,
+    "checked_at": "2026-12-27T09:58:25.092332867Z"
+  },
+  {
+    "address": "109.185.124.55:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5650.629459,
+    "checked_at": "2026-12-27T09:48:49.782000682Z"
+  },
+  {
+    "address": "46.214.152.30:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5670.777471,
+    "checked_at": "2026-12-27T12:16:17.861414135Z"
+  },
+  {
+    "address": "47.247.131.18:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5688.421960999999,
+    "checked_at": "2026-12-27T12:19:49.307511002Z"
+  },
+  {
+    "address": "213.6.193.90:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5733.141625,
+    "checked_at": "2026-12-27T11:31:16.748361291Z"
+  },
+  {
+    "address": "78.131.12.138:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5785.851535,
+    "checked_at": "2026-12-27T12:55:28.879473236Z"
+  },
+  {
+    "address": "187.251.238.198:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5797.472197,
+    "checked_at": "2026-12-27T11:06:15.239121906Z"
+  },
+  {
+    "address": "177.99.218.187:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5880.050951,
+    "checked_at": "2026-12-27T10:50:15.10457737Z"
+  },
+  {
+    "address": "31.145.83.2:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5884.115204000001,
+    "checked_at": "2026-12-27T11:38:16.786467488Z"
+  },
+  {
+    "address": "47.247.130.6:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5887.230512,
+    "checked_at": "2026-12-27T12:19:54.13810925Z"
+  },
+  {
+    "address": "102.177.115.206:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5887.516907,
+    "checked_at": "2026-12-27T09:28:48.828408385Z"
+  },
+  {
+    "address": "70.38.101.182:40000",
+    "proxy_type": "socks5",
+    "latency_ms": 5893.914362,
+    "checked_at": "2026-12-27T12:48:54.470762586Z"
+  },
+  {
+    "address": "24.240.201.212:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5896.768143,
+    "checked_at": "2026-12-27T11:35:27.429616338Z"
+  },
+  {
+    "address": "200.125.44.242:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5939.5085149999995,
+    "checked_at": "2026-12-27T11:22:49.016882443Z"
+  },
+  {
+    "address": "167.99.3.26:6265",
+    "proxy_type": "socks5",
+    "latency_ms": 5946.163089,
+    "checked_at": "2026-12-27T10:27:33.889556779Z"
+  },
+  {
+    "address": "167.99.3.26:7430",
+    "proxy_type": "socks5",
+    "latency_ms": 5949.4715080000005,
+    "checked_at": "2026-12-27T10:27:38.957987788Z"
+  },
+  {
+    "address": "43.108.108.171:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5957.890329,
+    "checked_at": "2026-12-27T11:49:29.225137038Z"
+  },
+  {
+    "address": "78.187.157.235:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 5975.651738,
+    "checked_at": "2026-12-27T12:55:36.999952651Z"
+  },
+  {
+    "address": "47.247.130.54:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6017.344456,
+    "checked_at": "2026-12-27T12:19:48.617010271Z"
+  },
+  {
+    "address": "70.116.217.242:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6020.514048,
+    "checked_at": "2026-12-27T12:48:46.912200007Z"
+  },
+  {
+    "address": "178.160.199.30:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6052.370239,
+    "checked_at": "2026-12-27T10:50:37.835322069Z"
+  },
+  {
+    "address": "45.179.145.12:6080",
+    "proxy_type": "socks5",
+    "latency_ms": 6078.960097,
+    "checked_at": "2026-12-27T12:00:25.740921907Z"
+  },
+  {
+    "address": "129.222.104.140:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6131.646581,
+    "checked_at": "2026-12-27T10:04:10.135364151Z"
+  },
+  {
+    "address": "102.69.146.59:7080",
+    "proxy_type": "socks5",
+    "latency_ms": 6173.133893,
+    "checked_at": "2026-12-27T09:29:51.380027695Z"
+  },
+  {
+    "address": "85.132.42.228:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6204.48882,
+    "checked_at": "2026-12-27T13:04:33.523663849Z"
+  },
+  {
+    "address": "148.230.249.114:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6262.614236,
+    "checked_at": "2026-12-27T10:14:37.516754772Z"
+  },
+  {
+    "address": "177.253.163.98:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6271.760325,
+    "checked_at": "2026-12-27T10:49:42.722694416Z"
+  },
+  {
+    "address": "221.176.85.225:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6275.611107,
+    "checked_at": "2026-12-27T11:33:27.49157793Z"
+  },
+  {
+    "address": "121.241.64.115:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6282.832262999999,
+    "checked_at": "2026-12-27T10:01:04.112007411Z"
   },
   {
     "address": "177.253.103.74:1080",
     "proxy_type": "socks5",
-    "latency_ms": 13896.449970000001,
-    "checked_at": "2026-12-27T03:07:28.549256731Z"
+    "latency_ms": 6369.2443619999995,
+    "checked_at": "2026-12-27T10:49:40.925574871Z"
   },
   {
-    "address": "195.13.182.212:8080",
+    "address": "201.4.65.79:46266",
     "proxy_type": "socks5",
-    "latency_ms": 13929.285886000001,
-    "checked_at": "2026-12-27T03:35:57.054611102Z"
+    "latency_ms": 6407.965872,
+    "checked_at": "2026-12-27T11:24:03.969512402Z"
   },
   {
-    "address": "149.248.18.106:1081",
+    "address": "102.223.120.93:1080",
     "proxy_type": "socks5",
-    "latency_ms": 14352.012899,
-    "checked_at": "2026-12-27T02:32:46.469245952Z"
+    "latency_ms": 6472.539718,
+    "checked_at": "2026-12-27T09:29:36.643961122Z"
   },
   {
-    "address": "130.94.43.234:11080",
+    "address": "47.247.130.246:1080",
     "proxy_type": "socks5",
-    "latency_ms": 14517.976383000001,
-    "checked_at": "2026-12-27T02:23:08.589571926Z"
+    "latency_ms": 6513.505607,
+    "checked_at": "2026-12-27T12:19:48.120732423Z"
   },
   {
-    "address": "130.94.43.234:1080",
+    "address": "138.3.218.141:54261",
     "proxy_type": "socks5",
-    "latency_ms": 14790.269745,
-    "checked_at": "2026-12-27T02:23:08.589412089Z"
+    "latency_ms": 6571.206645,
+    "checked_at": "2026-12-27T10:07:25.539872547Z"
+  },
+  {
+    "address": "177.26.117.101:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6622.199633,
+    "checked_at": "2026-12-27T10:49:46.03366953Z"
+  },
+  {
+    "address": "154.68.1.3:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6634.82051,
+    "checked_at": "2026-12-27T10:18:19.145583088Z"
+  },
+  {
+    "address": "200.170.200.106:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6698.831813,
+    "checked_at": "2026-12-27T11:22:57.771885684Z"
+  },
+  {
+    "address": "181.216.42.106:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6856.522642,
+    "checked_at": "2026-12-27T10:55:16.323927107Z"
+  },
+  {
+    "address": "148.230.175.77:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 6891.623612,
+    "checked_at": "2026-12-27T10:14:36.637503447Z"
+  },
+  {
+    "address": "72.131.213.139:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 7011.827499,
+    "checked_at": "2026-12-27T12:54:05.765184946Z"
+  },
+  {
+    "address": "187.223.113.51:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 7071.141060999999,
+    "checked_at": "2026-12-27T11:06:09.536550364Z"
+  },
+  {
+    "address": "110.38.233.122:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 7081.163845,
+    "checked_at": "2026-12-27T09:51:53.866579145Z"
+  },
+  {
+    "address": "193.33.157.5:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 7196.663618,
+    "checked_at": "2026-12-27T11:16:01.327624354Z"
+  },
+  {
+    "address": "47.247.130.238:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 7331.668147,
+    "checked_at": "2026-12-27T12:19:48.822345218Z"
+  },
+  {
+    "address": "118.179.27.153:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 7486.210088,
+    "checked_at": "2026-12-27T09:58:26.416980505Z"
+  },
+  {
+    "address": "47.247.131.242:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 7534.605698,
+    "checked_at": "2026-12-27T12:19:56.686517628Z"
+  },
+  {
+    "address": "82.163.7.151:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 7701.838702,
+    "checked_at": "2026-12-27T13:02:50.957024339Z"
+  },
+  {
+    "address": "23.141.116.9:9000",
+    "proxy_type": "socks5",
+    "latency_ms": 7812.623645000001,
+    "checked_at": "2026-12-27T11:34:30.261567896Z"
+  },
+  {
+    "address": "152.69.202.88:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 8103.121942,
+    "checked_at": "2026-12-27T10:17:06.969686145Z"
+  },
+  {
+    "address": "223.254.131.51:10802",
+    "proxy_type": "socks5",
+    "latency_ms": 8219.696688999999,
+    "checked_at": "2026-12-27T11:34:20.766218215Z"
+  },
+  {
+    "address": "167.99.3.26:6914",
+    "proxy_type": "socks5",
+    "latency_ms": 8256.288311,
+    "checked_at": "2026-12-27T10:27:38.575006026Z"
+  },
+  {
+    "address": "103.190.120.79:10001",
+    "proxy_type": "socks5",
+    "latency_ms": 8401.560786,
+    "checked_at": "2026-12-27T09:37:21.092254976Z"
+  },
+  {
+    "address": "186.233.119.183:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 8477.389548,
+    "checked_at": "2026-12-27T11:05:31.119105141Z"
+  },
+  {
+    "address": "78.40.198.4:8443",
+    "proxy_type": "socks5",
+    "latency_ms": 8512.837517,
+    "checked_at": "2026-12-27T12:55:50.718877807Z"
+  },
+  {
+    "address": "94.232.62.170:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 8995.913724999999,
+    "checked_at": "2026-12-27T13:12:45.545121246Z"
+  },
+  {
+    "address": "43.135.145.201:10808",
+    "proxy_type": "socks5",
+    "latency_ms": 9145.269589,
+    "checked_at": "2026-12-27T11:49:42.617667136Z"
+  },
+  {
+    "address": "77.238.237.253:41414",
+    "proxy_type": "socks5",
+    "latency_ms": 9233.198936,
+    "checked_at": "2026-12-27T12:54:52.563422159Z"
+  },
+  {
+    "address": "119.28.14.23:2046",
+    "proxy_type": "socks5",
+    "latency_ms": 9637.314179,
+    "checked_at": "2026-12-27T09:59:08.630389182Z"
+  },
+  {
+    "address": "119.28.14.23:2053",
+    "proxy_type": "socks5",
+    "latency_ms": 10068.146063,
+    "checked_at": "2026-12-27T09:58:54.930667751Z"
+  },
+  {
+    "address": "119.28.14.23:2085",
+    "proxy_type": "socks5",
+    "latency_ms": 10098.319594999999,
+    "checked_at": "2026-12-27T09:58:55.315032786Z"
+  },
+  {
+    "address": "57.128.231.218:1006",
+    "proxy_type": "socks5",
+    "latency_ms": 10199.228584,
+    "checked_at": "2026-12-27T12:28:06.133749249Z"
+  },
+  {
+    "address": "109.107.166.207:30385",
+    "proxy_type": "socks5",
+    "latency_ms": 10231.118604000001,
+    "checked_at": "2026-12-27T09:48:39.310920326Z"
+  },
+  {
+    "address": "47.247.131.14:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 10259.801914,
+    "checked_at": "2026-12-27T12:19:53.633893282Z"
+  },
+  {
+    "address": "82.163.7.168:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 10714.521257,
+    "checked_at": "2026-12-27T13:02:48.779690739Z"
+  },
+  {
+    "address": "91.243.98.96:2080",
+    "proxy_type": "socks5",
+    "latency_ms": 10739.701766,
+    "checked_at": "2026-12-27T13:10:49.969318274Z"
+  },
+  {
+    "address": "103.100.188.21:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 11064.335156000001,
+    "checked_at": "2026-12-27T09:29:54.486933333Z"
+  },
+  {
+    "address": "113.161.185.238:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 11178.810803999999,
+    "checked_at": "2026-12-27T09:53:09.719029529Z"
+  },
+  {
+    "address": "92.5.160.32:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 11447.879266,
+    "checked_at": "2026-12-27T13:11:22.425609591Z"
+  },
+  {
+    "address": "57.128.231.218:1007",
+    "proxy_type": "socks5",
+    "latency_ms": 11767.491849,
+    "checked_at": "2026-12-27T12:28:07.704297487Z"
+  },
+  {
+    "address": "34.215.163.194:10811",
+    "proxy_type": "socks5",
+    "latency_ms": 11924.843095,
+    "checked_at": "2026-12-27T11:39:37.934448941Z"
+  },
+  {
+    "address": "161.97.78.86:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 11983.599472,
+    "checked_at": "2026-12-27T10:24:00.4795406Z"
+  },
+  {
+    "address": "141.11.103.235:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 12234.975736999999,
+    "checked_at": "2026-12-27T10:10:27.948093567Z"
+  },
+  {
+    "address": "120.133.82.62:44163",
+    "proxy_type": "socks5",
+    "latency_ms": 12395.185306,
+    "checked_at": "2026-12-27T10:00:02.614207655Z"
+  },
+  {
+    "address": "86.110.194.159:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 12759.731711,
+    "checked_at": "2026-12-27T13:05:51.880278176Z"
+  },
+  {
+    "address": "34.124.190.108:8080",
+    "proxy_type": "socks5",
+    "latency_ms": 12769.910216,
+    "checked_at": "2026-12-27T11:39:26.15485029Z"
+  },
+  {
+    "address": "38.242.158.117:9050",
+    "proxy_type": "socks5",
+    "latency_ms": 13000.842719,
+    "checked_at": "2026-12-27T11:45:33.251369878Z"
+  },
+  {
+    "address": "57.128.231.218:1005",
+    "proxy_type": "socks5",
+    "latency_ms": 13425.111105999998,
+    "checked_at": "2026-12-27T12:28:14.860609723Z"
+  },
+  {
+    "address": "176.215.179.44:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 13526.483987000001,
+    "checked_at": "2026-12-27T10:48:59.05861535Z"
+  },
+  {
+    "address": "94.179.153.218:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 13603.45745,
+    "checked_at": "2026-12-27T13:12:34.168576777Z"
+  },
+  {
+    "address": "152.67.221.233:8008",
+    "proxy_type": "socks5",
+    "latency_ms": 13978.326076,
+    "checked_at": "2026-12-27T10:17:02.772715161Z"
+  },
+  {
+    "address": "185.135.81.149:9060",
+    "proxy_type": "socks5",
+    "latency_ms": 13994.978274,
+    "checked_at": "2026-12-27T10:57:59.235706497Z"
+  },
+  {
+    "address": "140.82.35.234:44444",
+    "proxy_type": "socks5",
+    "latency_ms": 14343.071011,
+    "checked_at": "2026-12-27T10:10:01.694481342Z"
+  },
+  {
+    "address": "158.101.8.92:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 14418.541223,
+    "checked_at": "2026-12-27T10:22:09.241019423Z"
+  },
+  {
+    "address": "161.97.153.238:9050",
+    "proxy_type": "socks5",
+    "latency_ms": 14542.784475,
+    "checked_at": "2026-12-27T10:24:01.350402041Z"
+  },
+  {
+    "address": "88.247.171.120:1080",
+    "proxy_type": "socks5",
+    "latency_ms": 14609.113081,
+    "checked_at": "2026-12-27T13:06:58.639677147Z"
   }
 ]
