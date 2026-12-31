@@ -5,9 +5,9 @@ A curated list of free public proxies, updated frequently to ensure accessibilit
 
 ## Last Updated
 <!-- generated:stats:start -->
-**Last Updated**: Thursday, 31 December 2026, 03:25:43 UTC<br>
-**Total Scraped Proxies**: 656258<br>
-**Total Checked Proxies**: 2594
+**Last Updated**: Thursday, 31 December 2026, 11:05:24 UTC<br>
+**Total Scraped Proxies**: 657767<br>
+**Total Checked Proxies**: 2744
 <!-- generated:stats:end -->
 
 ## Download
